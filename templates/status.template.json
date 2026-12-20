@@ -1,0 +1,32 @@
+{
+  "course_slug": "<course-slug>",
+  "group_slug": "<group-slug>",
+  "homework_slug": "<hw-slug>",
+  "homework_title": "<Назва ДЗ>",
+  "lms_homework_id": "<lms-homework-id>",
+  "lms_group_id": "<lms-group-id>",
+  "lesson_id": null,
+  "review_plan_path": "courses/<course-slug>/review-plans/<hw-slug>.review-plan.md",
+  "review_plan_status": "missing",
+  "override_plan_path": null,
+  "last_synced_at": null,
+  "submissions": {
+    "<student-id>": {
+      "student_name": "<Ім'я Прізвище>",
+      "latest_answer_id": "<lms-latest-answer-id>",
+      "latest_assessment_id": null,
+      "lms_status": "pending",
+      "local_status": "pending",
+      "submission_type": "initial",
+      "submitted_at": null,
+      "score": null,
+      "previous_score": null,
+      "draft_path": null,
+      "published_at": null,
+      "gdrive_actions": [],
+      "lms_action": null,
+      "blocker_reason": null,
+      "history": []
+    }
+  }
+}

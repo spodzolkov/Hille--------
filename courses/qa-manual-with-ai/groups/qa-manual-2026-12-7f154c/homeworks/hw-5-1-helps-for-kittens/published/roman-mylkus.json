@@ -1,0 +1,32 @@
+{
+  "published_at": "2026-12-20T00:37:00+02:00",
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-5-1-helps-for-kittens",
+  "student_name": "Roman Mylkus",
+  "student_id": "6aef742c89485e0a7c2afe76",
+  "lms_homework_id": "6b094cf93468125613096419",
+  "result_id": "6b25953ff9c98c7e739fd793",
+  "latest_answer_id": "6b26a16cb8bb887ec5de6f7a",
+  "latest_assessment_id": "6b267a4ed8e3317ea1f1bed0",
+  "submission_type": "resubmission",
+  "previous_score": 98,
+  "score": 100,
+  "slides_publishing": {
+    "file_id": "1PwH-aH0nQEU0_RaTVwYsDYFgneFXbnIX",
+    "file_type": "pptx",
+    "channel": "google_slides_ui_playwright",
+    "new_replies_posted": 6,
+    "new_block_a_comments": 0,
+    "resolve": false,
+    "verified_all_6": true
+  },
+  "lms_publishing": {
+    "tool": "hillel-lms:lms_update_homework_grade",
+    "target_assessment_id": "6b267a4ed8e3317ea1f1bed0",
+    "points": 100,
+    "marked_read": true,
+    "comment": "Дякую за якісне доопрацювання роботи. Більшість залишених запитань опрацьовано точно й по суті.\n\nПідтверджені уточнення:\n• Відсутність валюти в тексті вимог та конфлікт лімітів поповнення між Сл. 2 і Сл. 6.\n• Проблема актуальності фіксованого 2025 року для терміну дії картки.\n• Помилка в написі на кнопці поповнення та розбіжність між вимогою disabled і активним виглядом кнопки оплати на макеті.\n• Слушне зауваження щодо відображення CVV у контексті нефункціональних вимог безпеки.\n\nЗалишив відповіді під Вашими новими коментарями в презентації. Для повної картини варто також переглянути відкрите запитання на Сл. 4 — воно допоможе звернути увагу на ще одну важливу невідповідність макета. Роботу зараховано з максимальним балом — 100/100.",
+    "verified": true
+  }
+}

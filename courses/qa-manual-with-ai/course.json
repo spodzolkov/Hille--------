@@ -1,0 +1,47 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "lms_course_id": "5b9de7f9de1038dbaafc2dbd",
+  "title": "QA Manual with AI",
+  "default_max_score": 100,
+  "default_rework_policy": "provisional_grade_and_new_assessment",
+  "language": "uk",
+  "groups": [
+    {
+      "group_slug": "qa-manual-2026-12-7f154c",
+      "lms_group_id": "6a96b0afc7d0890c617f154c",
+      "start_date": "2026-12-01",
+      "status": "active"
+    },
+    {
+      "group_slug": "archived-2026-06-c17f",
+      "lms_group_id": "69d604a6dab7fe0858d017c3",
+      "start_date": "2026-06-16",
+      "status": "archived"
+    },
+    {
+      "group_slug": "archived-2026-06-94fe",
+      "lms_group_id": "69b91ffdf1c3c920dd0094fe",
+      "start_date": "2026-06-01",
+      "status": "archived"
+    },
+    {
+      "group_slug": "archived-2026-01-ae2e",
+      "lms_group_id": "68e4e4de2c3816100196ae2e",
+      "start_date": "2026-01-12",
+      "status": "archived"
+    },
+    {
+      "group_slug": "archived-2025-12-64df",
+      "lms_group_id": "68f9ed9a582b26f25ca064df",
+      "start_date": "2025-12-05",
+      "status": "archived"
+    },
+    {
+      "group_slug": "archived-2025-08-b03f",
+      "lms_group_id": "685a6eb493737a922e61b03f",
+      "start_date": "2025-08-28",
+      "status": "archived"
+    }
+  ],
+  "last_synced_at": "2026-12-19T13:20:00+02:00"
+}

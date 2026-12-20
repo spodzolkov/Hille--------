@@ -1,0 +1,37 @@
+{
+  "published_at": "2026-12-19T16:22:54+02:00",
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-5-1-helps-for-kittens",
+  "student_name": "Нікіта Лагно",
+  "student_id": "6afdc0c471d43c16fd188880",
+  "lms_homework_id": "6b094cf93468125613096419",
+  "result_id": "6b2660bfa51c9d7e958338bb",
+  "latest_answer_id": "6b2660bfa51c9d7e958338ab",
+  "latest_assessment_id": "6b26933e94d8337e89f6161b",
+  "submission_type": "initial",
+  "score": 82,
+  "slides_publishing": {
+    "file_id": "1MMUw9i-JYG5MKCESBIMjqWirHIq4ssfY",
+    "file_type": "pptx",
+    "channel": "google_slides_ui_playwright",
+    "student_threads_replied": 23,
+    "new_block_a_comments": 6,
+    "total_open_threads_verified": 29,
+    "pre_existing_resolved_threads": 1,
+    "unreplied_threads": 0
+  },
+  "lms_publishing": {
+    "tool": "hillel-lms:lms_grade_homework",
+    "target_answer_id": "6b2660bfa51c9d7e958338ab",
+    "lms_assessment_id": "6b26933e94d8337e89f6161b",
+    "points": 82,
+    "comment": "Дякую за виконану роботу. У презентації опрацьовано обидва розділи — Account і Donate — і залишено 23 змістовні коментарі у формі конкретних запитань до вимог.\n\nСильні знахідки:\n• Виявлено ключові суперечності та критичні прогалини: неправильну назву поля в тексті помилки під First name, конфлікт лімітів 10 000 vs 100 000 при поповненні картки, активну кнопку Confirm payment попри вимогу disabled, проблему актуальності фіксованого 2025 року для терміну дії картки, а також відсутність перевірки достатності коштів при донаті.\n• Сильні запитання з аналізу граничних значень і форматів: включність меж (2–20 символів, 50 000), дробові значення (0,1 / 0.1), пробіли в сумі поповнення (\"10 000\") і при копіюванні номера картки, невалідна дата 00/02, спецсимволи (апостроф у прізвищі).\n• Окремо відзначу слушне зауваження щодо відсутності переліку підтримуваних версій ОС (iOS/Android) у контексті нефункціональних вимог.\n\nВодночас є кілька моментів, які варто доопрацювати. Перегляньте, будь ласка, мої коментарі у файлі презентації (особливо там, де залишено запитання). Доповніть роботу потрібними уточненнями й надсилайте ще раз, щоб отримати максимальний бал.",
+    "assessment_date": "2026-12-19T14:22:54.019Z",
+    "api_response": {
+      "check_time": 737,
+      "count": 5
+    },
+    "verified": true
+  }
+}

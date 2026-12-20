@@ -1,0 +1,17 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-2-craps-state-diagram",
+  "homework_title": "Створення State transition diagram до додатку “Гра в кості Крепс”",
+  "lms_homework_id": "6b094cf93468125613096412",
+  "lms_group_id": "6a96b0afc7d0890c617f154c",
+  "lesson_id": "6a96b0afc7d0890c617f1565",
+  "lesson_number": 6,
+  "hw_number": 6.2,
+  "deadline": "2026-12-25T17:15:00.000Z",
+  "review_plan_path": "courses/qa-manual-with-ai/review-plans/hw-6-2-craps-state-diagram.review-plan.md",
+  "review_plan_status": "approved",
+  "override_plan_path": null,
+  "last_synced_at": "2026-12-20T21:25:00+02:00",
+  "submissions": {}
+}

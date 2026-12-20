@@ -1,0 +1,25 @@
+{
+  "published_at": "2026-12-20T00:37:00+02:00",
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "Roman Mylkus",
+  "student_id": "6aef742c89485e0a7c2afe76",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b26a3ea778d957eb942ccd3",
+  "latest_answer_id": "6b26a3ea778d957eb942ccc2",
+  "latest_assessment_id": "6b2704cd3cbf1e7eadc7628d",
+  "submission_type": "initial",
+  "score": 100,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "lms_publishing": {
+    "tool": "hillel-lms:lms_grade_homework",
+    "target_answer_id": "6b26a3ea778d957eb942ccc2",
+    "lms_assessment_id": "6b2704cd3cbf1e7eadc7628d",
+    "points": 100,
+    "comment": "Дякую за виконану роботу. Формат Google Sheets є повністю допустимим, таблиця охайна й читабельна.\n\nСильні сторони:\n• Точно виділено всі 4 параметри та їхні допустимі значення з вимог (Оренда, Район, Тварини, Поверх).\n• Для числового поля «Поверх» коректно застосовано EP та 2-точковий BVA ({0, 1, 50, 51}): повністю покрито всі три класи еквівалентності — невалідний (< 1 через 0), валідний ([1..50] через 1 і 50) та невалідний (> 50 через 51).\n• Побудована матриця Pairwise (16 рядків) не містить дублікатів і забезпечує 100% попарне покриття (62 з 62 пар) за мінімальної кількості тестів.\n\nУсі вимоги завдання виконано в повному обсязі. Роботу зараховано з максимальним балом — 100/100.",
+    "assessment_date": "2026-12-19T22:27:25.085Z",
+    "verified": true
+  }
+}

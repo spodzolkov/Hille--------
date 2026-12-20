@@ -1,0 +1,35 @@
+{
+  "published_at": "2026-12-19T16:08:58+02:00",
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-5-1-helps-for-kittens",
+  "student_name": "Андрій Галагуз",
+  "student_id": "6b0421d916f3911d3dc9f288",
+  "lms_homework_id": "6b094cf93468125613096419",
+  "result_id": "6b2645d9f9c98c7e73a13567",
+  "latest_answer_id": "6b2645d9f9c98c7e73a13557",
+  "latest_assessment_id": "6b268ffa0c0f387e439770f4",
+  "submission_type": "initial",
+  "score": 73,
+  "slides_publishing": {
+    "file_id": "18VX08ObYdGKu3fACkGl5RDTeAR0DRKp_",
+    "file_type": "pptx",
+    "channel": "google_slides_ui_playwright",
+    "student_threads_replied": 35,
+    "new_block_a_comments": 6,
+    "total_threads_verified": 41
+  },
+  "lms_publishing": {
+    "tool": "hillel-lms:lms_grade_homework",
+    "target_answer_id": "6b2645d9f9c98c7e73a13557",
+    "lms_assessment_id": "6b268ffa0c0f387e439770f4",
+    "points": 73,
+    "comment": "Дякую за виконану роботу. У презентації опрацьовано слайди 2–14 і залишено 36 коментарів по обох розділах — Account і Donate.\n\nСильні знахідки:\n• Виявлено важливі суперечності: ліміт 10 000 vs 100 000 при поповненні картки, конфлікт між блокуванням невалідних символів і помилкою валідації, а також активна кнопка Confirm payment попри вимогу disabled.\n• Зафіксовано низку прогалин повноти: відсутність валюти, поведінки після досягнення ліміту 5 карток, валідації поповнення, правил видалення картки з позитивним балансом, опису чекбокса та посилання Terms of Service, сценаріїв закриття pop-up'ів Thank you і Transaction failed.\n• Окремо відзначу слушне зауваження щодо відсутності переліку підтримуваних ОС (Android/iOS) у контексті нефункціональних вимог.\n\nВодночас є кілька моментів, які варто доопрацювати. Перегляньте, будь ласка, мої коментарі у файлі презентації (особливо там, де залишено запитання). Доповніть роботу потрібними уточненнями й надсилайте ще раз, щоб отримати максимальний бал.",
+    "assessment_date": "2026-12-19T14:08:58.839Z",
+    "api_response": {
+      "check_time": 868,
+      "count": 4
+    },
+    "verified": true
+  }
+}

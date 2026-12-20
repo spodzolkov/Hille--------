@@ -1,0 +1,22 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "Андрій Галагуз",
+  "student_id": "6b0421d916f3911d3dc9f288",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b2805f3a51c9d7e9587dd79",
+  "latest_answer_id": "6b2805f3a51c9d7e9587dd68",
+  "latest_assessment_id": "6b2827483cbf1e7eadca6059",
+  "submission_type": "initial",
+  "published_at": "2026-12-20T19:06:48.792Z",
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "lms_action": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "assessment_id_param": "6b2805f3a51c9d7e9587dd68",
+    "returned_assessment_id": "6b2827483cbf1e7eadca6059",
+    "score": 100,
+    "status": "published"
+  }
+}

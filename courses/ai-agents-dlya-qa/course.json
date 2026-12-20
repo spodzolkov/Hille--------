@@ -1,0 +1,18 @@
+{
+  "course_slug": "ai-agents-dlya-qa",
+  "lms_course_id": "6a54d43e5e9510f77d75eca4",
+  "title": "AI Agents для QA",
+  "default_max_score": 100,
+  "default_rework_policy": "provisional_grade_and_new_assessment",
+  "language": "uk",
+  "groups": [
+    {
+      "group_slug": "ai-agents-qa-2026-10-7e8eed",
+      "lms_group_id": "6a709ca873144c36df7e8eed",
+      "start_date": "2026-10-05",
+      "end_date": "2026-12-03",
+      "status": "completed"
+    }
+  ],
+  "last_synced_at": "2026-12-19T13:20:00+02:00"
+}

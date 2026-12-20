@@ -1,0 +1,27 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "Вадим Бортняк",
+  "student_id": "6b0303f1d892981d31adb5db",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b27e2f60c0f387e439ae8af",
+  "previous_answer_id": "6b27e2f60c0f387e439ae89e",
+  "previous_assessment_id": "6b27fabed8e3317ea1f5ce05",
+  "previous_score": 92,
+  "latest_answer_id": "6b2805b6778d957eb9469270",
+  "latest_assessment_id": "6b28274994d8337e89faa4b0",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-20T19:06:49.220Z",
+  "delivery_mode": "lms_only",
+  "rework_policy": "provisional_grade_and_new_assessment",
+  "gdrive_actions": [],
+  "lms_action": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "assessment_id_param": "6b2805b6778d957eb9469270",
+    "returned_assessment_id": "6b28274994d8337e89faa4b0",
+    "score": 100,
+    "previous_assessment_preserved": true,
+    "status": "published"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-5-1-helps-for-kittens",
+  "student_name": "Вадим Бортняк",
+  "student_id": "6b0303f1d892981d31adb5db",
+  "lms_homework_id": "6b094cf93468125613096419",
+  "result_id": "6b27bbd53cbf1e7eadc8accc",
+  "latest_answer_id": "6b27c24fa51c9d7e9586c5fa",
+  "latest_assessment_id": "6b27f320b8bb887ec5e228e2",
+  "previous_assessment_id": "6b27c001b8bb887ec5e15eb5",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-20T15:24:16.410Z",
+  "delivery_mode": "hybrid",
+  "gdrive_actions": [
+    { "tool": "gdrive:addComment", "file_id": "1Dokbam2Sr3z1FIVeSM9ZJR50UGB98A-8uu4mMPCM5Cc", "comment_id": "doco.5zGtJJTgeS89IzPvbHFnDw" },
+    { "tool": "gdrive:addComment", "file_id": "1Dokbam2Sr3z1FIVeSM9ZJR50UGB98A-8uu4mMPCM5Cc", "comment_id": "doco.Pfar47SNpRCXAIsowii25Q" },
+    { "tool": "gdrive:addComment", "file_id": "1Dokbam2Sr3z1FIVeSM9ZJR50UGB98A-8uu4mMPCM5Cc", "comment_id": "doco.ua7p9dCuxgPoiUoI5OwsJw" },
+    { "tool": "gdrive:addComment", "file_id": "1Dokbam2Sr3z1FIVeSM9ZJR50UGB98A-8uu4mMPCM5Cc", "comment_id": "doco.Z9LD98j42_Z-rhrvOE8E4g" },
+    { "tool": "gdrive:addComment", "file_id": "1Dokbam2Sr3z1FIVeSM9ZJR50UGB98A-8uu4mMPCM5Cc", "comment_id": "doco.2q2eJLBLVDrEgoE0kdnvug" },
+    { "tool": "gdrive:addComment", "file_id": "1Dokbam2Sr3z1FIVeSM9ZJR50UGB98A-8uu4mMPCM5Cc", "comment_id": "doco.5pAI4mXlfdIHTxNjQxgiNw" }
+  ],
+  "lms_action": {
+    "tool": "hillel-lms:lms_grade_homework",
+    "assessment_id_param": "6b27c24fa51c9d7e9586c5fa",
+    "returned_assessment_id": "6b27f320b8bb887ec5e228e2",
+    "score": 70,
+    "status": "published",
+    "previous_comment_preserved": true
+  },
+  "notes": "Published 6 Block A comments to Google Doc, then added NEW LMS assessment (70/100) without modifying the previous access-request assessment (6b27c001b8bb887ec5e15eb5)."
+}

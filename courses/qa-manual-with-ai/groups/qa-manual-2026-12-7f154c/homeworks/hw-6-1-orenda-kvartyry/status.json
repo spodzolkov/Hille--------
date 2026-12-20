@@ -1,0 +1,195 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "homework_title": "Оренда квартири",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "lms_group_id": "6a96b0afc7d0890c617f154c",
+  "lesson_id": "6a96b0afc7d0890c617f1565",
+  "lesson_number": 6,
+  "hw_number": 6.1,
+  "deadline": "2026-12-25T17:15:00.000Z",
+  "review_plan_path": "courses/qa-manual-with-ai/review-plans/hw-6-1-orenda-kvartyry.review-plan.md",
+  "review_plan_status": "approved",
+  "override_plan_path": null,
+  "last_synced_at": "2026-12-20T21:25:00+02:00",
+  "submissions": {
+    "6ae220169c0da704d7886074": {
+      "student_name": "Oleksii Boiko",
+      "assessment_id": "6b258d5cb8bb887ec5dbee3d",
+      "latest_answer_id": "6b258d5cb8bb887ec5dbee2d",
+      "latest_assessment_id": "6b263c97a79f807e61f9f5d8",
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "initial",
+      "submitted_at": "2026-12-18T19:45:32.518Z",
+      "score": 100,
+      "previous_score": null,
+      "draft_path": null,
+      "published_at": "2026-12-19T10:13:11+02:00",
+      "gdrive_actions": [],
+      "lms_action": "already_graded_in_lms",
+      "blocker_reason": null,
+      "history": []
+    },
+    "6aef742c89485e0a7c2afe76": {
+      "student_name": "Roman Mylkus",
+      "assessment_id": "6b26a3ea778d957eb942ccd3",
+      "latest_answer_id": "6b26a3ea778d957eb942ccc2",
+      "latest_assessment_id": "6b2704cd3cbf1e7eadc7628d",
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "initial",
+      "submitted_at": "2026-12-19T15:34:02.279Z",
+      "score": 100,
+      "previous_score": null,
+      "proposed_score": 100,
+      "draft_path": "drafts/roman-mylkus.md",
+      "published_at": "2026-12-20T00:37:00+02:00",
+      "gdrive_actions": [],
+      "lms_action": "lms_grade_homework",
+      "blocker_reason": null,
+      "history": [
+        {
+          "at": "2026-12-19T23:30:00+02:00",
+          "event": "Initial submission received in LMS (Google Sheets)"
+        },
+        {
+          "at": "2026-12-19T23:40:00+02:00",
+          "event": "Drafted feedback (proposed score: 71/100)"
+        },
+        {
+          "at": "2026-12-19T23:54:00+02:00",
+          "event": "Recalculated score to 78/100 (positive integers only constraint)"
+        },
+        {
+          "at": "2026-12-20T00:05:00+02:00",
+          "event": "Raised score to 88/100 (no double penalty for derived effects)"
+        },
+        {
+          "at": "2026-12-20T00:10:00+02:00",
+          "event": "Re-graded to 85/100 (added invalid equivalence classes <0 and >50 to plan)"
+        },
+        {
+          "at": "2026-12-20T00:17:00+02:00",
+          "event": "Re-graded to 92/100 (invalid floor values allowed inside Pairwise)"
+        },
+        {
+          "at": "2026-12-20T00:21:00+02:00",
+          "event": "Re-graded to 96/100 (0 and negative integers combined as single class <1)"
+        },
+        {
+          "at": "2026-12-20T00:24:00+02:00",
+          "event": "Re-graded to 100/100 (expected results and numbering out of HW 6.1 scope)"
+        },
+        {
+          "at": "2026-12-20T00:37:00+02:00",
+          "event": "Published in Hillel LMS (100/100, lms_only)"
+        }
+      ]
+    },
+    "6b0303f1d892981d31adb5db": {
+      "student_name": "Вадим Бортняк",
+      "assessment_id": "6b27e2f60c0f387e439ae8af",
+      "latest_answer_id": "6b2805b6778d957eb9469270",
+      "latest_assessment_id": "6b28274994d8337e89faa4b0",
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-20T16:43:34.039Z",
+      "score": 100,
+      "previous_score": 92,
+      "proposed_score": 100,
+      "draft_path": "drafts/vadym-bortniak.md",
+      "published_at": "2026-12-20T19:06:49.220Z",
+      "gdrive_actions": [],
+      "lms_action": "lms_grade_homework",
+      "blocker_reason": null,
+      "extracted_urls": [
+        "https://docs.google.com/document/d/12uIV5dmBOThFkAwueMFotAq0SdgBvSTlVkZH8ai-4kM/edit?tab=t.0"
+      ],
+      "files": [
+        {
+          "file_id": 1369871,
+          "mongo_id": "6b280589781bec7e42c62735",
+          "originalname": "testcases Bortniak V.xlsx"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T17:34:00+02:00",
+          "event": "Initial submission received in LMS (Google Docs + xlsx)"
+        },
+        {
+          "at": "2026-12-20T17:38:00+02:00",
+          "event": "Google Doc collected, attached xlsx blocked by lms_get_file_text 404; awaiting local file"
+        },
+        {
+          "at": "2026-12-20T17:41:00+02:00",
+          "event": "Fixed hillel-lms MCP file download (GET /files/:id), parsed xlsx (98/98 pairs, 32 rows), drafted feedback (92/100)"
+        },
+        {
+          "at": "2026-12-20T17:56:46+02:00",
+          "event": "Published in Hillel LMS (92/100, lms_only)"
+        },
+        {
+          "at": "2026-12-20T20:55:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, latest_answer_id: 6b2805b6778d957eb9469270, file: testcases Bortniak V.xlsx)"
+        },
+        {
+          "at": "2026-12-20T21:03:00+02:00",
+          "event": "Drafted resubmission feedback (proposed score: 100/100, 71/71 pairs, 20 rows xlsx, Google Doc synced, lms_only)"
+        },
+        {
+          "at": "2026-12-20T21:10:00+02:00",
+          "event": "Published NEW LMS assessment (100/100, lms_only, assessment_id: 6b28274994d8337e89faa4b0; previous 92 preserved)"
+        }
+      ],
+      "previous_answer_id": "6b27e2f60c0f387e439ae89e",
+      "answers_count": 2,
+      "unread": false
+    },
+    "6b0421d916f3911d3dc9f288": {
+      "student_name": "Андрій Галагуз",
+      "assessment_id": "6b2805f3a51c9d7e9587dd79",
+      "latest_answer_id": "6b2805f3a51c9d7e9587dd68",
+      "latest_assessment_id": "6b2827483cbf1e7eadca6059",
+      "answers_count": 1,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "initial",
+      "submitted_at": "2026-12-20T16:44:35.281Z",
+      "score": 100,
+      "previous_score": null,
+      "draft_path": "drafts/andrii-halahuz.md",
+      "published_at": "2026-12-20T19:06:48.792Z",
+      "gdrive_actions": [],
+      "lms_action": "lms_grade_homework",
+      "blocker_reason": null,
+      "extracted_urls": [],
+      "files": [
+        {
+          "file_id": 1369872,
+          "mongo_id": "6b2805d5a79f807e61ff19ca",
+          "originalname": "DZ_6.1_Halahuz_Andrii.xlsx"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T20:55:00+02:00",
+          "event": "Initial submission received in LMS (file: DZ_6.1_Halahuz_Andrii.xlsx)"
+        },
+        {
+          "at": "2026-12-20T21:03:00+02:00",
+          "event": "Drafted feedback (proposed score: 100/100, 44/44 pairs, 12 rows xlsx, lms_only)"
+        },
+        {
+          "at": "2026-12-20T21:10:00+02:00",
+          "event": "Published in Hillel LMS (100/100, lms_only, assessment_id: 6b2827483cbf1e7eadca6059)"
+        }
+      ],
+      "proposed_score": 100
+    }
+  }
+}

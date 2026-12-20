@@ -1,0 +1,42 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-5-1-helps-for-kittens",
+  "student_name": "Альона Петушкова",
+  "student_id": "6b05b862fb9a75f1552b9519",
+  "lms_homework_id": "6b094cf93468125613096419",
+  "result_id": "6b282a6ebb75077e5a993d9d",
+  "latest_answer_id": "6b282a6ebb75077e5a993d8d",
+  "latest_assessment_id": "6b282dda778d957eb9474238",
+  "submission_type": "initial",
+  "published_at": "2026-12-20T19:34:50.224Z",
+  "delivery_mode": "hybrid",
+  "gdrive_actions": [
+    {
+      "channel": "google_slides_ui_playwright",
+      "file_id": "1AzCcz-dM4VeBcgR-ZaFw5QCHLKICK9B_",
+      "file_type": "pptx",
+      "student_threads_replied": 28,
+      "new_block_a_comments": 7,
+      "block_a_slides_verified": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        10,
+        11
+      ],
+      "total_threads_verified": 35,
+      "unreplied_threads": 0,
+      "all_ok_after_reload": true
+    }
+  ],
+  "lms_action": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "assessment_id_param": "6b282a6ebb75077e5a993d8d",
+    "returned_assessment_id": "6b282dda778d957eb9474238",
+    "score": 78,
+    "status": "published"
+  }
+}

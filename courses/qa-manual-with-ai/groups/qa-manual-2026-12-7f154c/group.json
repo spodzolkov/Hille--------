@@ -1,0 +1,17 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "course_title": "QA Manual with AI",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "group_title": "QA Manual with AI (старт 01.12.2026)",
+  "lms_group_id": "6a96b0afc7d0890c617f154c",
+  "workbook_id": "696e46b9812e88ce08a8975b",
+  "start_date": "2026-12-01",
+  "status": "active",
+  "students_count": 17,
+  "lessons_total": 33,
+  "lessons_completed": 6,
+  "avg_attendance_pct": 85.3,
+  "avg_hw_pct": 25.5,
+  "pending_homeworks_count": 0,
+  "last_synced_at": "2026-12-20T21:35:00+02:00"
+}
