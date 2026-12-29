@@ -1,0 +1,26 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-2-craps-state-diagram",
+  "student_name": "Нікіта Лагно",
+  "student_id": "6afdc0c471d43c16fd188880",
+  "lms_homework_id": "6b094cf93468125613096412",
+  "result_id": "6b325abacef23ee6be719fe5",
+  "latest_answer_id": "6b325ab9cef23ee6be719fd4",
+  "latest_assessment_id": "6b338203cef23ee6be774595",
+  "submission_type": "initial",
+  "published_at": "2026-12-29T09:48:51.362Z",
+  "score": 73,
+  "previous_score": null,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b325ab9cef23ee6be719fd4",
+    "returned_assessment_id": "6b338203cef23ee6be774595",
+    "points": 73,
+    "assessment_date": "2026-12-29T09:48:51.362Z",
+    "note": "Проміжна оцінка 73/100 (lms_only, DZ_6_2_Nikita_Lahno.png).",
+    "verified": true
+  }
+}

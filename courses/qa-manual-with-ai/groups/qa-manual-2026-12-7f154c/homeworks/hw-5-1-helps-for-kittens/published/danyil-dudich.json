@@ -1,0 +1,37 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-5-1-helps-for-kittens",
+  "student_name": "Даниїл Дудіч",
+  "student_id": "6b084c888c5918567384f207",
+  "lms_homework_id": "6b094cf93468125613096419",
+  "result_id": "6b2aca06566ee14f8399948b",
+  "latest_answer_id": "6b2aca06566ee14f8399947b",
+  "latest_assessment_id": "6b2ae117d1e5cd5218204405",
+  "submission_type": "initial",
+  "published_at": "2026-12-22T20:44:07.624Z",
+  "score": 69,
+  "previous_score": null,
+  "delivery_mode": "hybrid",
+  "slides_publishing": {
+    "file_id": "1X7SasEWySLwsNEJXJBtR6uRiy56EFOre",
+    "file_type": "pptx",
+    "channel": "google_slides_ui_playwright",
+    "student_threads_replied": 15,
+    "new_block_a_comments": 6,
+    "block_a_slides_verified": [3, 4, 5, 6, 9, 11],
+    "total_threads_verified": 21,
+    "unreplied_threads_all_14_slides": 0,
+    "multi_reply_conflicts": 0,
+    "resolve": false,
+    "verified_after_reload": true
+  },
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b2aca06566ee14f8399947b",
+    "returned_assessment_id": "6b2ae117d1e5cd5218204405",
+    "points": 69,
+    "assessment_date": "2026-12-22T20:44:07.624Z",
+    "verified": true
+  }
+}

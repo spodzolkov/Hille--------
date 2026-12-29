@@ -1,0 +1,26 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-2-craps-state-diagram",
+  "student_name": "Вадим Бортняк",
+  "student_id": "6b0303f1d892981d31adb5db",
+  "lms_homework_id": "6b094cf93468125613096412",
+  "result_id": "6b318151ef6fda248dfd25fe",
+  "latest_answer_id": "6b318151ef6fda248dfd25ed",
+  "latest_assessment_id": "6b3382011a8c0ae6e8ea5252",
+  "submission_type": "initial",
+  "published_at": "2026-12-29T09:48:49.520Z",
+  "score": 98,
+  "previous_score": null,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b318151ef6fda248dfd25ed",
+    "returned_assessment_id": "6b3382011a8c0ae6e8ea5252",
+    "points": 98,
+    "assessment_date": "2026-12-29T09:48:49.520Z",
+    "note": "Опубліковано 98/100 (lms_only, Google Docs із зображенням STD).",
+    "verified": true
+  }
+}

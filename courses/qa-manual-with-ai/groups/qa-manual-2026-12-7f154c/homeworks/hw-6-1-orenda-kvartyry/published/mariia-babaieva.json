@@ -1,0 +1,26 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "Марія Бабаєва",
+  "student_id": "6a469b1b2ed2eb8ebcb5ac49",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b2d0d10a4821824b19cc09d",
+  "latest_answer_id": "6b2d0d10a4821824b19cc08c",
+  "latest_assessment_id": "6b2eca7b39206724cc87dbea",
+  "submission_type": "initial",
+  "published_at": "2026-12-25T19:56:43.682Z",
+  "score": 96,
+  "previous_score": null,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b2d0d10a4821824b19cc08c",
+    "returned_assessment_id": "6b2eca7b39206724cc87dbea",
+    "points": 96,
+    "assessment_date": "2026-12-25T19:56:43.682Z",
+    "note": "Опубліковано 96/100 (lms_only, Google Docs, 53/53 пар, 12 рядків; -2 за 25, -2 за оформлення/TC-12).",
+    "verified": true
+  }
+}

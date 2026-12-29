@@ -1,0 +1,37 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "Максим Чебунін",
+  "student_id": "6a6c5bc6dd3b9580ffe89f82",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b29a7b81a4f1485e6436be8",
+  "previous_answer_id": "6b29a7b81a4f1485e6436bd7",
+  "latest_answer_id": "6b2b17550d6ae9523c0d75bf",
+  "latest_assessment_id": "6b2b7f36d1e5cd5218225143",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-23T07:58:46.841Z",
+  "score": 100,
+  "previous_score": 98,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b29a7b81a4f1485e6436bd7",
+      "returned_assessment_id": "6b2abe4d96da0352483ec5b2",
+      "points": 98,
+      "assessment_date": "2026-12-22T18:15:41.066Z",
+      "verified": true
+    }
+  ],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b2b17550d6ae9523c0d75bf",
+    "returned_assessment_id": "6b2b7f36d1e5cd5218225143",
+    "points": 100,
+    "assessment_date": "2026-12-23T07:58:46.841Z",
+    "note": "Новий запис оцінки 100/100 (lms_only, 44/44 пар, 12 рядків Google Docs) на перездачу; попередній запис 6b2abe4d96da0352483ec5b2 (98/100) збережено без змін.",
+    "verified": true
+  }
+}

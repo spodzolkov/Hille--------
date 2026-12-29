@@ -1,0 +1,58 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-2-craps-state-diagram",
+  "student_name": "В'ячеслав Катруц",
+  "student_id": "6b05d74491d00c53e6fa41ca",
+  "lms_homework_id": "6b094cf93468125613096412",
+  "result_id": "6b2ad3cf51692651f4725c86",
+  "previous_answer_id": "6b2d477b36fb7221e1a878e3",
+  "latest_answer_id": "6b2fadd8c23f9b24a53a8c2a",
+  "latest_assessment_id": "6b30f07370c1f124c0646e0f",
+  "submission_type": "resubmission",
+  "type": "graded_provisional",
+  "published_at": "2026-12-27T11:03:15.692Z",
+  "score": 68,
+  "previous_score": 64,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_reply_homework_as_coach",
+      "type": "access_request_viewer",
+      "path_id_param": "6b2ad3cf51692651f4725c86",
+      "returned_reply_id": "6b2ae3a1566ee14f839a4cb8",
+      "points": null,
+      "replied_at": "2026-12-22T20:54:57.325Z",
+      "note": "Google Drive файл 1Bo7edrk1fYV0rBvjXgi1hulQRd_oK3k5 повернув HTTP 403 — надіслано запит доступу Viewer на fluffy999@gmail.com без виставлення оцінки.",
+      "verified": true
+    },
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b2ae3f507b26b52541479ad",
+      "returned_assessment_id": "6b2af44aec4ff952001515e3",
+      "points": 52,
+      "assessment_date": "2026-12-22T22:06:02.475Z",
+      "note": "Попередня проміжна оцінка 52/100 збережена без змін.",
+      "verified": true
+    },
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b2d477b36fb7221e1a878e3",
+      "returned_assessment_id": "6b2eca7fef6fda248df3e5b0",
+      "points": 64,
+      "assessment_date": "2026-12-25T19:56:47.023Z",
+      "note": "Попередня проміжна оцінка 64/100 збережена без змін.",
+      "verified": true
+    }
+  ],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b2fadd8c23f9b24a53a8c2a",
+    "returned_assessment_id": "6b30f07370c1f124c0646e0f",
+    "points": 68,
+    "assessment_date": "2026-12-27T11:03:15.692Z",
+    "note": "Новий запис проміжної оцінки 68/100 (lms_only, PNG 1030×757) на перездачу №2; попередні записи 6b2ae3a1566ee14f839a4cb8, 6b2af44aec4ff952001515e3 (52/100) і 6b2eca7fef6fda248df3e5b0 (64/100) збережено без змін.",
+    "verified": true
+  }
+}

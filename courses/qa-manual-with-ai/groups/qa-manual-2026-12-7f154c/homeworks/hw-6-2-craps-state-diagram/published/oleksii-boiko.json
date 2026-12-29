@@ -1,0 +1,38 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-2-craps-state-diagram",
+  "student_name": "Oleksii Boiko",
+  "student_id": "6ae220169c0da704d7886074",
+  "lms_homework_id": "6b094cf93468125613096412",
+  "result_id": "6b2d54b6c1e197242e9b50a6",
+  "previous_answer_id": "6b2d54b5c1e197242e9b5095",
+  "latest_answer_id": "6b314e32cbfe1521e02a2559",
+  "latest_assessment_id": "6b338200ba8236e615c530f0",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-29T09:48:48.916Z",
+  "score": 100,
+  "previous_score": 93,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b2d54b5c1e197242e9b5095",
+      "returned_assessment_id": "6b2eca7c1e577524226da9cc",
+      "points": 93,
+      "assessment_date": "2026-12-25T19:56:44.037Z",
+      "note": "Опубліковано 93/100 (lms_only, ДЗ_6_2_Бойко_Олексій.drawio, 8 станів, 16 підписаних переходів).",
+      "verified": true
+    }
+  ],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b314e32cbfe1521e02a2559",
+    "returned_assessment_id": "6b338200ba8236e615c530f0",
+    "points": 100,
+    "assessment_date": "2026-12-29T09:48:48.916Z",
+    "note": "Новий запис 100/100 (lms_only, ДЗ_6_2_Бойко_Олексій в2.drawio) на перездачу; попередній запис 93/100 (6b2eca7c1e577524226da9cc) збережено без змін.",
+    "verified": true
+  }
+}

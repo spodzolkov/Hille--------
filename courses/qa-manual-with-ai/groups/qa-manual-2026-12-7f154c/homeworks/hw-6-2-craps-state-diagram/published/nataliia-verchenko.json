@@ -1,0 +1,38 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-2-craps-state-diagram",
+  "student_name": "Наталія Верченко",
+  "student_id": "5b9de898de1038dbaafc5c1d",
+  "lms_homework_id": "6b094cf93468125613096412",
+  "result_id": "6b2c71f50c99bd748b4b05fa",
+  "previous_answer_id": "6b2c71f50c99bd748b4b05e9",
+  "latest_answer_id": "6b332c3f665822e3b3fc046e",
+  "latest_assessment_id": "6b33820298f6eee3b117b3b6",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-29T09:48:50.726Z",
+  "score": 81,
+  "previous_score": 69,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b2c71f50c99bd748b4b05e9",
+      "returned_assessment_id": "6b2eca7e1e577524226daa0d",
+      "points": 69,
+      "assessment_date": "2026-12-25T19:56:46.143Z",
+      "note": "Опубліковано проміжну оцінку 69/100 (lms_only, PNG + Drive .drawio, +2 відповіді на запитання студентки).",
+      "verified": true
+    }
+  ],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b332c3f665822e3b3fc046e",
+    "returned_assessment_id": "6b33820298f6eee3b117b3b6",
+    "points": 81,
+    "assessment_date": "2026-12-29T09:48:50.726Z",
+    "note": "Новий запис 81/100 (lms_only, DZ_6_2_NataliiaVerchenko.drawio) на перездачу; попередній запис 69/100 (6b2eca7e1e577524226daa0d) збережено без змін.",
+    "verified": true
+  }
+}

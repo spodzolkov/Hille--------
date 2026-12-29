@@ -1,5 +1,5 @@
 {
-  "published_at": "2026-12-20T00:37:00+02:00",
+  "published_at": "2026-12-21T18:24:41.905Z",
   "course_slug": "qa-manual-with-ai",
   "group_slug": "qa-manual-2026-12-7f154c",
   "homework_slug": "hw-5-1-helps-for-kittens",
@@ -7,28 +7,53 @@
   "student_id": "6ae220169c0da704d7886074",
   "lms_homework_id": "6b094cf93468125613096419",
   "result_id": "6b26a33594d8337e89f64fc9",
-  "latest_answer_id": "6b26a33594d8337e89f64fb9",
-  "latest_assessment_id": "6b2706feb8bb887ec5dfd2de",
-  "submission_type": "initial",
-  "score": 80,
+  "latest_answer_id": "6b285147b8bb887ec5e39fbd",
+  "latest_assessment_id": "6b296ee9f8a028859c2c2360",
+  "submission_type": "resubmission",
+  "score": 100,
+  "previous_score": 98,
+  "delivery_mode": "hybrid",
   "slides_publishing": {
     "file_id": "1ZNnvZooeBoGmEkAjz-uB9PPYq2RSxe9F",
     "file_type": "pptx",
     "channel": "google_slides_ui_playwright",
-    "student_threads_replied": 34,
-    "new_block_a_comments": 5,
-    "total_open_threads_verified": 39,
-    "pre_existing_resolved_threads": 3,
+    "new_replies_posted": 15,
+    "new_block_a_comments": 0,
+    "verified_after_reload": "15/15",
     "unreplied_threads": 0,
-    "resolve": false
+    "multi_reply_conflicts": 0,
+    "resolve": false,
+    "notes": "After first pass misplaced 6 replies due to stacked z-index cards, all 6 misplaced replies were deleted and reposted cleanly with zIndex=999999 + scoped cardLoc selectors; full post-reload scan verified 15/15 exact matches, unreplied=0, multiReplyCards=[]."
   },
   "lms_publishing": {
-    "tool": "hillel-lms:lms_grade_homework",
-    "target_answer_id": "6b26a33594d8337e89f64fb9",
-    "lms_assessment_id": "6b2706feb8bb887ec5dfd2de",
-    "points": 80,
-    "comment": "Дякую за виконану роботу. Опрацьовано обидва розділи — Account і Donate — а також мобільний макет, залишено 34 коментарі зі слайдів 1–14.\n\nСильні знахідки:\n• Виявлено важливі суперечності між текстом і макетами: блокування вводу на Сл. 3 vs кирилиця з помилкою на Сл. 4, помилка Last name під полем First name, конфлікт року дії картки (2025 vs 05/35), активний вигляд кнопки Confirm payment попри вимогу disabled, а також відмінність мобільного макета на Сл. 14.\n• Добре зафіксовані прогалини повноти: відсутність валюти, умов активації кнопок, поведінки при досягненні ліміту 5 карток, валідації поля поповнення, обов'язковості чекбокса Terms of Service та сценаріїв закриття pop-up'ів.\n• Окремо відзначу слушне зауваження щодо відсутності пріоритезації вимог (MoSCoW).\n\nВодночас є кілька суттєвих моментів, які варто доопрацювати. Перегляньте, будь ласка, мої коментарі у файлі презентації (особливо ті, що містять запитання). Доповніть роботу потрібними уточненнями й надсилайте ще раз, щоб отримати максимальний бал.",
-    "assessment_date": "2026-12-19T22:36:46.760Z",
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b285147b8bb887ec5e39fbd",
+    "returned_assessment_id": "6b296ee9f8a028859c2c2360",
+    "points": 100,
+    "assessment_date": "2026-12-21T18:24:41.905Z",
+    "policy": "provisional_grade_and_new_assessment",
     "verified": true
-  }
+  },
+  "previous_rounds": [
+    {
+      "published_at": "2026-12-20T00:37:00+02:00",
+      "submission_type": "initial",
+      "answer_id": "6b26a33594d8337e89f64fb9",
+      "assessment_id": "6b2706feb8bb887ec5dfd2de",
+      "score": 80,
+      "live_updated_score": 98,
+      "slides_publishing": {
+        "file_id": "1ZNnvZooeBoGmEkAjz-uB9PPYq2RSxe9F",
+        "file_type": "pptx",
+        "channel": "google_slides_ui_playwright",
+        "student_threads_replied": 34,
+        "new_block_a_comments": 5,
+        "total_open_threads_verified": 39,
+        "pre_existing_resolved_threads": 3,
+        "unreplied_threads": 0,
+        "resolve": false
+      },
+      "assessment_date": "2026-12-19T22:36:46.760Z"
+    }
+  ]
 }

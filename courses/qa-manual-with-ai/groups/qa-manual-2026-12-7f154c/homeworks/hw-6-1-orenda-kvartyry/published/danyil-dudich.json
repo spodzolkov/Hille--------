@@ -1,0 +1,26 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "Даниїл Дудіч",
+  "student_id": "6b084c888c5918567384f207",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b300fe9cbfe1521e0261594",
+  "latest_answer_id": "6b300fe9cbfe1521e0261583",
+  "latest_assessment_id": "6b30f071af6bd024996d6b0f",
+  "submission_type": "initial",
+  "published_at": "2026-12-27T11:03:13.604Z",
+  "score": 97,
+  "previous_score": null,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b300fe9cbfe1521e0261583",
+    "returned_assessment_id": "6b30f071af6bd024996d6b0f",
+    "points": 97,
+    "assessment_date": "2026-12-27T11:03:13.604Z",
+    "note": "Опубліковано 97/100 (lms_only, Google Docs, 12 унікальних рядків, 53/53 пар, 44/44 для {1,50}, BVA {0,1,50,51}).",
+    "verified": true
+  }
+}

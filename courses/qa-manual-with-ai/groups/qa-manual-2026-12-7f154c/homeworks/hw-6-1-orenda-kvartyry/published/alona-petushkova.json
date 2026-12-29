@@ -1,0 +1,38 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "Альона Петушкова",
+  "student_id": "6b05b862fb9a75f1552b9519",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b311d20c23f9b24a53f48d6",
+  "previous_answer_id": "6b311d20c23f9b24a53f48c5",
+  "latest_answer_id": "6b3160eccbfe1521e02aa863",
+  "latest_assessment_id": "6b338200feac9be6a6608f69",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-29T09:48:48.570Z",
+  "score": 100,
+  "previous_score": 44,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b311d20c23f9b24a53f48c5",
+      "returned_assessment_id": "6b31324dcbfe1521e029a5db",
+      "points": 44,
+      "assessment_date": "2026-12-27T15:44:13.660Z",
+      "note": "Проміжна оцінка 44/100 (lms_only, testcases (2).xlsx + скріншот OnlyTests PNG + пояснення).",
+      "verified": true
+    }
+  ],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b3160eccbfe1521e02aa863",
+    "returned_assessment_id": "6b338200feac9be6a6608f69",
+    "points": 100,
+    "assessment_date": "2026-12-29T09:48:48.570Z",
+    "note": "Новий запис 100/100 (lms_only, testcases.xlsx + скріншот OnlyTests) на перездачу; попередній запис 44/100 (6b31324dcbfe1521e029a5db) збережено без змін.",
+    "verified": true
+  }
+}

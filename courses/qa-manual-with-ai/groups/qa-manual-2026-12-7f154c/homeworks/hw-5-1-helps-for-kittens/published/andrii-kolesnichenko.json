@@ -1,0 +1,103 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-5-1-helps-for-kittens",
+  "student_name": "Андрій Колесніченко",
+  "student_id": "6ab268c56a01808f025cb3eb",
+  "lms_homework_id": "6b094cf93468125613096419",
+  "result_id": "6b2873d50c0f387e439cd90d",
+  "previous_answer_id": "6b2873d50c0f387e439cd8fd",
+  "latest_answer_id": "6b328915b3166be69aaaa40f",
+  "latest_assessment_id": "6b3385e11a8c0ae6e8ea69b0",
+  "submission_type": "resubmission",
+  "delivery_mode": "hybrid",
+  "published_at": "2026-12-29T10:05:21.517Z",
+  "score": 60,
+  "previous_score": 50,
+  "gdrive_actions": [
+    {
+      "type": "slides_ui_block_b_replies",
+      "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+      "count": 18,
+      "unreplied": 0,
+      "resolve": false,
+      "verified_after_reload": true
+    },
+    {
+      "type": "slides_ui_block_a_comment",
+      "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+      "slide": 3,
+      "slide_id": "id.g22c99d132d4_0_17",
+      "count": 1,
+      "verified_after_reload": true
+    },
+    {
+      "type": "slides_ui_block_a_comment",
+      "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+      "slide": 4,
+      "slide_id": "id.g22c99d132d4_0_26",
+      "count": 1,
+      "verified_after_reload": true
+    },
+    {
+      "type": "slides_ui_block_a_comment",
+      "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+      "slide": 5,
+      "slide_id": "id.g22c99d132d4_0_126",
+      "count": 1,
+      "verified_after_reload": true
+    },
+    {
+      "type": "slides_ui_block_a_comment",
+      "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+      "slide": 6,
+      "slide_id": "id.g22c99d132d4_0_221",
+      "count": 1,
+      "verified_after_reload": true
+    },
+    {
+      "type": "slides_ui_block_a_comment",
+      "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+      "slide": 7,
+      "slide_id": "id.g22c99d132d4_0_228",
+      "count": 1,
+      "verified_after_reload": true
+    },
+    {
+      "type": "slides_ui_block_a_comment",
+      "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+      "slide": 9,
+      "slide_id": "id.g22cea08b1ea_0_1",
+      "count": 1,
+      "verified_after_reload": true
+    },
+    {
+      "type": "slides_ui_block_a_comment",
+      "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+      "slide": 11,
+      "slide_id": "id.g22cea08b1ea_0_182",
+      "count": 1,
+      "verified_after_reload": true
+    }
+  ],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b2873d50c0f387e439cd8fd",
+      "returned_assessment_id": "6b296d26e3ded88619e37c97",
+      "points": 50,
+      "assessment_date": "2026-12-21T18:17:10.206Z",
+      "note": "Проміжна оцінка 50/100 авансом + детальна інструкція з додавання посилання та доступу в Google Drive / LMS",
+      "verified": true
+    }
+  ],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b328915b3166be69aaaa40f",
+    "returned_assessment_id": "6b3385e11a8c0ae6e8ea69b0",
+    "points": 60,
+    "assessment_date": "2026-12-29T10:05:21.517Z",
+    "note": "Новий запис 60/100 (hybrid: 18 відповідей Блоку B + 7 коментарів Блоку A на слайдах 3, 4, 5, 6, 7, 9, 11 у Slides UI із верифікацією після перезавантаження + LMS). Попередній аванс 50/100 (6b296d26e3ded88619e37c97) збережено без змін.",
+    "verified": true
+  }
+}

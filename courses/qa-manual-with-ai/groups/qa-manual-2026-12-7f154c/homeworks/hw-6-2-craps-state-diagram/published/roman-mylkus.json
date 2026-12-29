@@ -1,0 +1,38 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-2-craps-state-diagram",
+  "student_name": "Roman Mylkus",
+  "student_id": "6aef742c89485e0a7c2afe76",
+  "lms_homework_id": "6b094cf93468125613096412",
+  "result_id": "6b2d2dcdd9603d24e0108ae6",
+  "previous_answer_id": "6b2d2dcdd9603d24e0108ad5",
+  "latest_answer_id": "6b2ff62da4821824b1a70ed9",
+  "latest_assessment_id": "6b30f071ef6fda248dfa5490",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-27T11:03:13.979Z",
+  "score": 95,
+  "previous_score": 80,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b2d2dcdd9603d24e0108ad5",
+      "returned_assessment_id": "6b2eca7ca4821824b1a39b0a",
+      "points": 80,
+      "assessment_date": "2026-12-25T19:56:44.941Z",
+      "note": "Попередня оцінка 80/100 (DZ_6.2_Roman_Mylkus.drawio) збережена без змін.",
+      "verified": true
+    }
+  ],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b2ff62da4821824b1a70ed9",
+    "returned_assessment_id": "6b30f071ef6fda248dfa5490",
+    "points": 95,
+    "assessment_date": "2026-12-27T11:03:13.979Z",
+    "note": "Новий запис 95/100 (lms_only, DZ_6.2_Roman_Mylkus (1).drawio) на перездачу; попередній запис 80/100 (6b2eca7ca4821824b1a39b0a) збережено без змін.",
+    "verified": true
+  }
+}

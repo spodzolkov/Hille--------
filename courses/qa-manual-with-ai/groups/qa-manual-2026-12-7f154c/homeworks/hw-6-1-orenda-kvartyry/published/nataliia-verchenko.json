@@ -1,0 +1,22 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "Наталія Верченко",
+  "student_id": "5b9de898de1038dbaafc5c1d",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b2946e76bc0a98358bd053f",
+  "latest_answer_id": "6b2946e76bc0a98358bd052e",
+  "latest_assessment_id": "6b296c0dcab83d85931a1ed6",
+  "submission_type": "initial",
+  "published_at": "2026-12-21T18:12:29.468Z",
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "lms_action": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "assessment_id_param": "6b2946e76bc0a98358bd052e",
+    "returned_assessment_id": "6b296c0dcab83d85931a1ed6",
+    "score": 98,
+    "status": "published"
+  }
+}

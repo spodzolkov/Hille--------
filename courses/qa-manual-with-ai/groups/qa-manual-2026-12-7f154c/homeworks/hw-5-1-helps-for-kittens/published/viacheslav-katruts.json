@@ -6,28 +6,53 @@
   "student_id": "6b05d74491d00c53e6fa41ca",
   "lms_homework_id": "6b094cf93468125613096419",
   "result_id": "6b27c289bb75077e5a97bb5b",
-  "latest_answer_id": "6b27c289bb75077e5a97bb4b",
-  "latest_assessment_id": "6b27f51ba79f807e61feca89",
-  "submission_type": "initial",
-  "published_at": "2026-12-20T15:32:43.799Z",
+  "latest_answer_id": "6b2948de6bc0a98358bd170f",
+  "latest_assessment_id": "6b296f8ecab83d85931a3996",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-21T18:27:26.193Z",
+  "score": 98,
+  "previous_score": 98,
   "delivery_mode": "hybrid",
-  "gdrive_actions": [
+  "slides_publishing": {
+    "file_id": "16ZfHNrw1-_Chm712Pxh_uih4wnzHZctJ",
+    "file_type": "pptx",
+    "channel": "google_slides_ui_playwright",
+    "new_replies_posted": 7,
+    "new_block_a_comments": 0,
+    "verified_after_reload": "7/7",
+    "unreplied_threads_all_14_slides": 0,
+    "multi_reply_conflicts": 0,
+    "resolve": false,
+    "notes": "XML inspection of comment7.xml revealed that the supposed 8th 'duplicate' thread on Slide 9 ('Не збігається з умавами на першому слайді') was NOT a new comment — the student added a ♥️ reaction at 2026-12-21T15:33 UTC to the prior reply, updating parent dt. Only 7 genuinely new unreplied threads existed (Slides 3, 4, 6, 7, 9 x2, 10). All 7 replied and verified across all 14 slides after reload."
+  },
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b2948de6bc0a98358bd170f",
+    "returned_assessment_id": "6b296f8ecab83d85931a3996",
+    "points": 98,
+    "assessment_date": "2026-12-21T18:27:26.193Z",
+    "policy": "provisional_grade_and_new_assessment",
+    "verified": true
+  },
+  "previous_rounds": [
     {
-      "channel": "google_slides_ui_playwright",
-      "file_id": "16ZfHNrw1-_Chm712Pxh_uih4wnzHZctJ",
-      "file_type": "pptx",
-      "student_threads_replied": 14,
-      "new_block_a_comments": 8,
-      "block_a_slides_verified": [3, 4, 6, 7, 9, 9, 10, 11],
-      "total_threads_verified": 22,
-      "notes": "All 8 Block A comments reverse-verified (count=1 each, exact slide=id match): Slide 3 (0_17), Slide 4 (0_26), Slide 6 (0_221), Slide 7 (0_228), Slide 9 x2 (0_1), Slide 10 (0_91), Slide 11 (0_182). All 14 student threads replied (unreplied=0). Adjusted replies for i=0 (2025 expiry quote), i=1 (0 by default quote), and i=13 (donate any sum quote) after reading real quoted text in Google Slides UI."
+      "published_at": "2026-12-20T15:32:43.799Z",
+      "submission_type": "initial",
+      "answer_id": "6b27c289bb75077e5a97bb4b",
+      "assessment_id": "6b27f51ba79f807e61feca89",
+      "score": 65,
+      "live_updated_score": 98,
+      "gdrive_actions": [
+        {
+          "channel": "google_slides_ui_playwright",
+          "file_id": "16ZfHNrw1-_Chm712Pxh_uih4wnzHZctJ",
+          "file_type": "pptx",
+          "student_threads_replied": 14,
+          "new_block_a_comments": 8,
+          "block_a_slides_verified": [3, 4, 6, 7, 9, 9, 10, 11],
+          "total_threads_verified": 22
+        }
+      ]
     }
-  ],
-  "lms_action": {
-    "tool": "hillel-lms:lms_grade_homework",
-    "assessment_id_param": "6b27c289bb75077e5a97bb4b",
-    "returned_assessment_id": "6b27f51ba79f807e61feca89",
-    "score": 65,
-    "status": "published"
-  }
+  ]
 }

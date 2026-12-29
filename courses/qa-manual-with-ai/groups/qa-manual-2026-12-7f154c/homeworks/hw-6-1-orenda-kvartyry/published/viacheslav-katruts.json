@@ -1,0 +1,36 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-6-1-orenda-kvartyry",
+  "student_name": "В'ячеслав Катруц",
+  "student_id": "6b05d74491d00c53e6fa41ca",
+  "lms_homework_id": "6b094cf93468125613096411",
+  "result_id": "6b294d929c927c8601d10ae2",
+  "latest_answer_id": "6b2aa51096da0352483da75c",
+  "latest_assessment_id": "6b2abe4dec4ff95200137853",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-22T18:15:41.420Z",
+  "score": 100,
+  "previous_score": 83,
+  "delivery_mode": "lms_only",
+  "gdrive_actions": [],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b2aa51096da0352483da75c",
+    "returned_assessment_id": "6b2abe4dec4ff95200137853",
+    "points": 100,
+    "assessment_date": "2026-12-22T18:15:41.420Z",
+    "policy": "provisional_grade_and_new_assessment",
+    "verified": true
+  },
+  "previous_rounds": [
+    {
+      "submission_type": "initial",
+      "published_at": "2026-12-21T18:12:29.741Z",
+      "answer_id": "6b294d929c927c8601d10ad1",
+      "assessment_id": "6b296c0de3ded88619e3773f",
+      "score": 83,
+      "file": "testcases.xlsx"
+    }
+  ]
+}

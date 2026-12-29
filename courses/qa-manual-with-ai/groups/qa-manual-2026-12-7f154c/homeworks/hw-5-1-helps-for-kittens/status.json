@@ -12,7 +12,7 @@
   "review_plan_path": "courses/qa-manual-with-ai/review-plans/hw-5-1-helps-for-kittens.review-plan.md",
   "review_plan_status": "approved",
   "override_plan_path": null,
-  "last_synced_at": "2026-12-20T21:35:00+02:00",
+  "last_synced_at": "2026-12-29T12:06:00+02:00",
   "submissions": {
     "5b9de898de1038dbaafc5c1d": {
       "student_name": "Наталія Верченко",
@@ -166,17 +166,17 @@
     "6ae220169c0da704d7886074": {
       "student_name": "Oleksii Boiko",
       "assessment_id": "6b26a33594d8337e89f64fc9",
-      "latest_answer_id": "6b26a33594d8337e89f64fb9",
-      "latest_assessment_id": "6b2706feb8bb887ec5dfd2de",
+      "latest_answer_id": "6b285147b8bb887ec5e39fbd",
+      "latest_assessment_id": "6b296ee9f8a028859c2c2360",
       "lms_status": "assessed",
       "local_status": "published",
-      "submission_type": "initial",
-      "submitted_at": "2026-12-19T15:31:01.355Z",
-      "score": 98,
-      "previous_score": 80,
-      "proposed_score": 80,
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-20T22:05:59.161Z",
+      "score": 100,
+      "previous_score": 98,
+      "proposed_score": 100,
       "draft_path": "drafts/oleksii-boiko.md",
-      "published_at": "2026-12-20T00:37:00+02:00",
+      "published_at": "2026-12-21T18:24:41.905Z",
       "gdrive_actions": [
         {
           "channel": "google_slides_ui_playwright",
@@ -185,6 +185,15 @@
           "student_threads_replied": 34,
           "new_block_a_comments": 5,
           "total_open_threads_verified": 39,
+          "unreplied_threads": 0
+        },
+        {
+          "channel": "google_slides_ui_playwright",
+          "file_id": "1ZNnvZooeBoGmEkAjz-uB9PPYq2RSxe9F",
+          "file_type": "pptx",
+          "new_replies_posted": 15,
+          "new_block_a_comments": 0,
+          "verified_after_reload": "15/15",
           "unreplied_threads": 0
         }
       ],
@@ -206,7 +215,26 @@
         {
           "at": "2026-12-20T13:15:00+02:00",
           "event": "Synced live LMS grade update (98/100)"
+        },
+        {
+          "at": "2026-12-21T20:00:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, latest_answer_id: 6b285147b8bb887ec5e39fbd)"
+        },
+        {
+          "at": "2026-12-21T20:10:00+02:00",
+          "event": "Drafted resubmission feedback (proposed score: 100/100, 15 Block B replies, 0 new Block A)"
+        },
+        {
+          "at": "2026-12-21T20:24:41+02:00",
+          "event": "Published 15 replies in Google Slides UI (verified 15/15 after reload, unreplied=0) and NEW LMS assessment (100/100, assessment_id: 6b296ee9f8a028859c2c2360; previous 98 preserved)"
         }
+      ],
+      "previous_answer_id": "6b26a33594d8337e89f64fb9",
+      "answers_count": 2,
+      "unread": false,
+      "extracted_urls": [
+        "https://docs.google.com/presentation/d/1ZNnvZooeBoGmEkAjz-uB9PPYq2RSxe9F/edit?slide=id.g22cea08b1ea_0_192#slide=id.g22cea08b1ea_0_192",
+        "https://docs.google.com/presentation/d/1ZNnvZooeBoGmEkAjz-uB9PPYq2RSxe9F/edit?slide=id.g22cea08b1ea_0_182#slide=id.g22cea08b1ea_0_182"
       ]
     },
     "6b0303f1d892981d31adb5db": {
@@ -269,17 +297,17 @@
     "6b05d74491d00c53e6fa41ca": {
       "student_name": "В'ячеслав Катруц",
       "assessment_id": "6b27c289bb75077e5a97bb5b",
-      "latest_answer_id": "6b27c289bb75077e5a97bb4b",
-      "latest_assessment_id": "6b27f51ba79f807e61feca89",
+      "latest_answer_id": "6b2948de6bc0a98358bd170f",
+      "latest_assessment_id": "6b296f8ecab83d85931a3996",
       "lms_status": "assessed",
       "local_status": "published",
-      "submission_type": "initial",
-      "submitted_at": "2026-12-20T11:56:57.019Z",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-21T15:42:22.468Z",
       "score": 98,
-      "previous_score": 65,
-      "proposed_score": 65,
+      "previous_score": 98,
+      "proposed_score": 98,
       "draft_path": "drafts/viacheslav-katruts.md",
-      "published_at": "2026-12-20T15:32:43.799Z",
+      "published_at": "2026-12-21T18:27:26.193Z",
       "gdrive_actions": [
         {
           "channel": "google_slides_ui_playwright",
@@ -288,12 +316,22 @@
           "student_threads_replied": 14,
           "new_block_a_comments": 4,
           "total_threads_verified": 18
+        },
+        {
+          "channel": "google_slides_ui_playwright",
+          "file_id": "16ZfHNrw1-_Chm712Pxh_uih4wnzHZctJ",
+          "file_type": "pptx",
+          "new_replies_posted": 7,
+          "new_block_a_comments": 0,
+          "verified_after_reload": "7/7",
+          "unreplied_threads": 0
         }
       ],
       "lms_action": "lms_grade_homework",
       "blocker_reason": null,
       "extracted_urls": [
-        "https://docs.google.com/presentation/d/16ZfHNrw1-_Chm712Pxh_uih4wnzHZctJ/edit?slide=id.p1#slide=id.p1"
+        "https://docs.google.com/presentation/d/16ZfHNrw1-_Chm712Pxh_uih4wnzHZctJ/edit?slide=id.p1#slide=id.p1",
+        "https://docs.google.com/presentation/d/16ZfHNrw1-_Chm712Pxh_uih4wnzHZctJ/edit?slide=id.g22cea08b1ea_0_1#slide=id.g22cea08b1ea_0_1"
       ],
       "history": [
         {
@@ -311,8 +349,23 @@
         {
           "at": "2026-12-20T20:55:00+02:00",
           "event": "Synced live LMS grade update (65 -> 98/100)"
+        },
+        {
+          "at": "2026-12-21T20:00:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, latest_answer_id: 6b2948de6bc0a98358bd170f)"
+        },
+        {
+          "at": "2026-12-21T20:10:00+02:00",
+          "event": "Drafted resubmission feedback (proposed score: 98/100, 8 Block B replies, 0 new Block A)"
+        },
+        {
+          "at": "2026-12-21T20:27:26+02:00",
+          "event": "Published 7 replies in Google Slides UI (8th was ♥️ reaction on Slide 9, verified 7/7 after reload, unreplied=0) and NEW LMS assessment (98/100, assessment_id: 6b296f8ecab83d85931a3996; previous 98 preserved)"
         }
-      ]
+      ],
+      "previous_answer_id": "6b27c289bb75077e5a97bb4b",
+      "answers_count": 2,
+      "unread": false
     },
     "6a6c5bc6dd3b9580ffe89f82": {
       "student_name": "Максим Чебунін",
@@ -386,16 +439,16 @@
     "6b05b862fb9a75f1552b9519": {
       "student_name": "Альона Петушкова",
       "assessment_id": "6b282a6ebb75077e5a993d9d",
-      "latest_answer_id": "6b282a6ebb75077e5a993d8d",
-      "latest_assessment_id": "6b282dda778d957eb9474238",
-      "answers_count": 1,
+      "latest_answer_id": "6b299ad02cf0b385edcedfc8",
+      "latest_assessment_id": "6b299a716bc0a98358bff41c",
+      "answers_count": 3,
       "unread": false,
       "lms_status": "assessed",
       "local_status": "published",
       "submission_type": "initial",
-      "submitted_at": "2026-12-20T19:20:14.228Z",
-      "score": 78,
-      "previous_score": null,
+      "submitted_at": "2026-12-21T21:32:00.710Z",
+      "score": 100,
+      "previous_score": 78,
       "draft_path": "drafts/alona-petushkova.md",
       "published_at": "2026-12-20T19:34:50.224Z",
       "gdrive_actions": [
@@ -436,9 +489,269 @@
         {
           "at": "2026-12-20T21:35:00+02:00",
           "event": "Published 28 replies + 7 Block A comments in Google Slides UI (verified 35/35, unreplied=0, all 7 Block A slide IDs matched) and Hillel LMS (78/100, assessment_id: 6b282dda778d957eb9474238)"
+        },
+        {
+          "at": "2026-12-22T19:07:00+02:00",
+          "event": "Synced live LMS grade update (78 -> 100/100, latest_assessment_id: 6b299a716bc0a98358bff41c) and unread thank-you reply ('І Вам дякую, тихої ночі!', answers_count: 3)"
+        },
+        {
+          "at": "2026-12-22T20:16:00+02:00",
+          "event": "Marked thank-you reply as read in Hillel LMS (lms_mark_homework_read, result_id: 6b282a6ebb75077e5a993d9d)"
         }
       ],
       "proposed_score": 78
+    },
+    "6ab268c56a01808f025cb3eb": {
+      "student_name": "Андрій Колесніченко",
+      "assessment_id": "6b2873d50c0f387e439cd90d",
+      "previous_answer_id": "6b2873d50c0f387e439cd8fd",
+      "latest_answer_id": "6b328915b3166be69aaaa40f",
+      "latest_assessment_id": "6b3385e11a8c0ae6e8ea69b0",
+      "answers_count": 2,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-28T16:06:45.604Z",
+      "score": 60,
+      "previous_score": 50,
+      "draft_path": "drafts/andrii-kolesnichenko.md",
+      "published_at": "2026-12-29T10:05:21.517Z",
+      "gdrive_actions": [
+        {
+          "type": "slides_ui_block_b_replies",
+          "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+          "count": 18,
+          "unreplied": 0,
+          "resolve": false,
+          "verified_after_reload": true
+        },
+        {
+          "type": "slides_ui_block_a_comment",
+          "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+          "slide": 3,
+          "slide_id": "id.g22c99d132d4_0_17",
+          "count": 1,
+          "verified_after_reload": true
+        },
+        {
+          "type": "slides_ui_block_a_comment",
+          "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+          "slide": 4,
+          "slide_id": "id.g22c99d132d4_0_26",
+          "count": 1,
+          "verified_after_reload": true
+        },
+        {
+          "type": "slides_ui_block_a_comment",
+          "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+          "slide": 5,
+          "slide_id": "id.g22c99d132d4_0_126",
+          "count": 1,
+          "verified_after_reload": true
+        },
+        {
+          "type": "slides_ui_block_a_comment",
+          "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+          "slide": 6,
+          "slide_id": "id.g22c99d132d4_0_221",
+          "count": 1,
+          "verified_after_reload": true
+        },
+        {
+          "type": "slides_ui_block_a_comment",
+          "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+          "slide": 7,
+          "slide_id": "id.g22c99d132d4_0_228",
+          "count": 1,
+          "verified_after_reload": true
+        },
+        {
+          "type": "slides_ui_block_a_comment",
+          "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+          "slide": 9,
+          "slide_id": "id.g22cea08b1ea_0_1",
+          "count": 1,
+          "verified_after_reload": true
+        },
+        {
+          "type": "slides_ui_block_a_comment",
+          "file_id": "114XUURcFDPC3ZzoL30fGKmIqcKm71izm",
+          "slide": 11,
+          "slide_id": "id.g22cea08b1ea_0_182",
+          "count": 1,
+          "verified_after_reload": true
+        }
+      ],
+      "lms_action": {
+        "tool": "hillel-lms_lms:lms_grade_homework",
+        "target_answer_id": "6b328915b3166be69aaaa40f",
+        "returned_assessment_id": "6b3385e11a8c0ae6e8ea69b0",
+        "points": 60,
+        "assessment_date": "2026-12-29T10:05:21.517Z",
+        "verified": true
+      },
+      "blocker_reason": null,
+      "extracted_urls": [
+        "https://docs.google.com/presentation/d/114XUURcFDPC3ZzoL30fGKmIqcKm71izm/edit?usp=sharing&ouid=109952743119767100359&rtpof=true&sd=true"
+      ],
+      "history": [
+        {
+          "at": "2026-12-21T20:00:00+02:00",
+          "event": "Initial submission received in LMS (no URL/file; text: 'Відправив на пошту')"
+        },
+        {
+          "at": "2026-12-21T20:10:00+02:00",
+          "event": "Marked blocked_access (no link/file in LMS; private Gmail not accessed)"
+        },
+        {
+          "at": "2026-12-21T20:13:00+02:00",
+          "event": "Drafted advance 50/100 + step-by-step LMS submission instructions (awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-21T20:17:10+02:00",
+          "event": "Published advance 50/100 + instructions in Hillel LMS (assessment_id: 6b296d26e3ded88619e37c97)"
+        },
+        {
+          "at": "2026-12-29T10:49:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, answers_count: 2, attached Google Slides 114XUURcFDPC3ZzoL30fGKmIqcKm71izm, latest_answer_id: 6b328915b3166be69aaaa40f, at: 2026-12-28T16:06:45.604Z)"
+        },
+        {
+          "at": "2026-12-29T10:55:00+02:00",
+          "event": "Extracted 18 PPTX comments and drafted hybrid feedback (proposed_score: 60/100, 7 Block A + 18 Block B replies; awaiting Gate #2)"
+        },
+        {
+          "timestamp": "2026-12-29T10:05:21.517Z",
+          "event": "published",
+          "submission_type": "resubmission",
+          "score": 60,
+          "previous_score": 50,
+          "assessment_id": "6b3385e11a8c0ae6e8ea69b0",
+          "answer_id": "6b328915b3166be69aaaa40f",
+          "delivery_mode": "hybrid"
+        }
+      ],
+      "proposed_score": 60
+    },
+    "6a469b1b2ed2eb8ebcb5ac49": {
+      "student_name": "Марія Бабаєва",
+      "assessment_id": "6b297a1f6bc0a98358bf2524",
+      "latest_answer_id": "6b297a1f6bc0a98358bf2514",
+      "latest_assessment_id": "6b2eccfdaf6bd02499673cfc",
+      "answers_count": 1,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "initial",
+      "submitted_at": "2026-12-21T19:12:31.786Z",
+      "score": 59,
+      "previous_score": 0,
+      "proposed_score": 59,
+      "draft_path": "drafts/mariia-babaieva.md",
+      "published_at": "2026-12-25T20:07:25.046Z",
+      "gdrive_actions": [
+        {
+          "channel": "gdrive_inline_bold_text",
+          "file_id": "1-dGdRnrBg9RfpAtmqYYq0nNrnpN-Vem3qJxJmgkfbiM",
+          "comments_inserted_inline": 14,
+          "summary_block_inserted": true,
+          "prefix": "Від викладача:",
+          "style": "bold",
+          "prior_unanchored_comments_deleted": 8,
+          "verified": true
+        }
+      ],
+      "lms_action": "lms_grade_homework",
+      "blocker_reason": null,
+      "extracted_urls": [
+        "https://docs.google.com/document/d/1-dGdRnrBg9RfpAtmqYYq0nNrnpN-Vem3qJxJmgkfbiM/edit?usp=drivesdk"
+      ],
+      "history": [
+        {
+          "at": "2026-12-21T21:14:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, Google Docs, latest_answer_id: 6b297a1f6bc0a98358bf2514)"
+        },
+        {
+          "at": "2026-12-21T21:18:00+02:00",
+          "event": "Drafted feedback (proposed score: 59/100, 8 Block A comments in Google Doc, 0 student comments; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-22T20:17:00+02:00",
+          "event": "Instructor selected Option 2: prepared Commenter access request for fluffy999@gmail.com (awaiting Gate #2 confirmation of tool/text)"
+        },
+        {
+          "at": "2026-12-22T20:24:38+02:00",
+          "event": "Published Commenter access request in Hillel LMS via lms_grade_homework (score: 0, assessment_id: 6b2ac066566ee14f83994eca); draft 59/100 + 8 comments preserved awaiting access"
+        },
+        {
+          "at": "2026-12-25T22:07:25+02:00",
+          "event": "Reconnected gdrive MCP (main2), posted & verified 8 comments in Google Doc, published NEW LMS assessment (59/100, assessment_id: 6b2eccfdaf6bd02499673cfc; prior 0 record preserved); verified live"
+        },
+        {
+          "at": "2026-12-25T22:16:00+02:00",
+          "event": "Moved all 8 Google Doc comments inline directly into document body (bold, prefix 'Від викладача:'), verified formatting live, and deleted 8 redundant unanchored addComment entries"
+        },
+        {
+          "at": "2026-12-25T22:26:00+02:00",
+          "event": "Added 6 remaining item-level bold inline 'Від викладача:' comments (items 2,4,5,8,9,14 -> 14/14 total) plus final bold summary block (fixes + missing areas by original slide blocks 1-14); updated review plan & hw-evaluator skill"
+        }
+      ]
+    },
+    "6b084c888c5918567384f207": {
+      "student_name": "Даниїл Дудіч",
+      "assessment_id": "6b2aca06566ee14f8399948b",
+      "latest_answer_id": "6b2aca06566ee14f8399947b",
+      "latest_assessment_id": "6b2ae117d1e5cd5218204405",
+      "answers_count": 1,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "initial",
+      "submitted_at": "2026-12-22T19:05:42.211Z",
+      "score": 69,
+      "previous_score": null,
+      "proposed_score": 69,
+      "draft_path": "drafts/danyil-dudich.md",
+      "published_at": "2026-12-22T20:44:07.624Z",
+      "gdrive_actions": [
+        {
+          "channel": "google_slides_ui_playwright",
+          "file_id": "1X7SasEWySLwsNEJXJBtR6uRiy56EFOre",
+          "file_type": "pptx",
+          "student_threads_replied": 15,
+          "new_block_a_comments": 6,
+          "block_a_slides_verified": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            11
+          ],
+          "total_threads_verified": 21,
+          "unreplied_threads": 0,
+          "verified_after_reload": true
+        }
+      ],
+      "lms_action": "lms_grade_homework",
+      "blocker_reason": null,
+      "extracted_urls": [
+        "https://docs.google.com/presentation/d/1X7SasEWySLwsNEJXJBtR6uRiy56EFOre/edit?slide=id.g22cea08b1ea_0_91#slide=id.g22cea08b1ea_0_91"
+      ],
+      "history": [
+        {
+          "at": "2026-12-22T21:36:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, Google Slides, latest_answer_id: 6b2aca06566ee14f8399947b)"
+        },
+        {
+          "at": "2026-12-22T21:46:00+02:00",
+          "event": "Drafted feedback (proposed score: 69/100, 15 Block B replies + 6 Block A comments in Slides UI; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-22T22:44:07+02:00",
+          "event": "Published 15 replies + 6 Block A comments in Google Slides UI (verified 21/21 after reload, unreplied=0) and Hillel LMS (69/100, assessment_id: 6b2ae117d1e5cd5218204405)"
+        }
+      ]
     }
   }
 }

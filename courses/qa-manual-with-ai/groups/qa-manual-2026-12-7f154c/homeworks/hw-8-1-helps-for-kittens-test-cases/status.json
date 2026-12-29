@@ -1,0 +1,18 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-8-1-helps-for-kittens-test-cases",
+  "homework_title": "Написання тест кейсів до додатку “Helps for kittens”",
+  "lms_homework_id": "6b094cf93468125613096415",
+  "lms_group_id": "6a96b0afc7d0890c617f154c",
+  "lesson_id": "6a96b0afc7d0890c617f1567",
+  "lesson_number": 8,
+  "hw_number": 8.1,
+  "deadline": "2027-01-05T17:15:00.000Z",
+  "testcaselab_project_id": 13974,
+  "review_plan_path": "courses/qa-manual-with-ai/review-plans/hw-8-1-helps-for-kittens-test-cases.review-plan.md",
+  "review_plan_status": "approved",
+  "override_plan_path": null,
+  "last_synced_at": "2026-12-29T16:25:50+02:00",
+  "submissions": {}
+}

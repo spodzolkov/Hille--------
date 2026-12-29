@@ -12,6 +12,559 @@
   "review_plan_path": "courses/qa-manual-with-ai/review-plans/hw-6-2-craps-state-diagram.review-plan.md",
   "review_plan_status": "approved",
   "override_plan_path": null,
-  "last_synced_at": "2026-12-20T21:25:00+02:00",
-  "submissions": {}
+  "last_synced_at": "2026-12-29T16:29:00+02:00",
+  "submissions": {
+    "6b05d74491d00c53e6fa41ca": {
+      "student_name": "В'ячеслав Катруц",
+      "assessment_id": "6b2ad3cf51692651f4725c86",
+      "previous_answer_id": "6b2d477b36fb7221e1a878e3",
+      "latest_answer_id": "6b2fadd8c23f9b24a53a8c2a",
+      "latest_assessment_id": "6b30f07370c1f124c0646e0f",
+      "answers_count": 4,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-26T12:06:48.488Z",
+      "score": 68,
+      "previous_score": 64,
+      "proposed_score": 68,
+      "draft_path": "drafts/viacheslav-katruts.md",
+      "published_at": "2026-12-27T11:03:15.692Z",
+      "gdrive_actions": [],
+      "lms_action": "lms_grade_homework",
+      "blocker_reason": null,
+      "extracted_urls": [
+        "https://drive.google.com/file/d/1Bo7edrk1fYV0rBvjXgi1hulQRd_oK3k5/view?usp=sharing",
+        "https://lms.ithillel.ua/uploads/images/a8e810c3e5448d9ad3d7497293caf2d5.png",
+        "https://lms.ithillel.ua/uploads/images/4bd0070d331dcbf95edfd46213631e07.png"
+      ],
+      "history": [
+        {
+          "at": "2026-12-22T22:45:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, Google Drive file, latest_answer_id: 6b2ad3cf51692651f4725c76)"
+        },
+        {
+          "at": "2026-12-22T22:49:00+02:00",
+          "event": "Marked blocked_access: Drive API returned File not found and Playwright under fluffy999@gmail.com returned HTTP 403 (У доступі відмовлено); awaiting Gate #2 for access request"
+        },
+        {
+          "at": "2026-12-22T22:55:00+02:00",
+          "event": "Sent Viewer access request via lms_reply_homework_as_coach (path_id: result_id 6b2ad3cf51692651f4725c86, reply_id: 6b2ae3a1566ee14f839a4cb8, no score); verified in LMS session thread (unread: false, queue pending: 0)"
+        },
+        {
+          "at": "2026-12-22T23:56:00+02:00",
+          "event": "Student replied 'Відкрив' (unread: true, answers_count: 2, latest_answer_id: 6b2ae3f507b26b52541479ad, at: 2026-12-22T20:56:21.059Z); moved back to pending for review"
+        },
+        {
+          "at": "2026-12-22T23:59:00+02:00",
+          "event": "Evaluated 'Гра в кості' (.drawio, 10 vertices, 10 unlabeled edges); drafted feedback (proposed_score: 52/100, lms_only); awaiting Gate #2"
+        },
+        {
+          "at": "2026-12-23T00:06:02+02:00",
+          "event": "Published NEW LMS assessment (52/100, assessment_id: 6b2af44aec4ff952001515e3, lms_only; prior reply 6b2ae3a1566ee14f839a4cb8 preserved); verified live (unread: false, queue pending: 0)"
+        },
+        {
+          "at": "2026-12-25T21:41:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, answers_count: 3, inline image, latest_answer_id: 6b2d477b36fb7221e1a878e3, at: 2026-12-24T16:25:31.886Z)"
+        },
+        {
+          "at": "2026-12-25T21:48:00+02:00",
+          "event": "Reviewed resubmission PNG via Playwright and drafted feedback (proposed_score: 64/100, previous: 52/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-25T21:56:47+02:00",
+          "event": "Published NEW LMS assessment (64/100, lms_only, assessment_id: 6b2eca7fef6fda248df3e5b0; prior 52 assessment 6b2af44aec4ff952001515e3 preserved); verified live (unread: false)"
+        },
+        {
+          "at": "2026-12-27T12:49:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, answers_count: 4, inline PNG 4bd0070d331dcbf95edfd46213631e07.png, latest_answer_id: 6b2fadd8c23f9b24a53a8c2a, at: 2026-12-26T12:06:48.488Z)"
+        },
+        {
+          "at": "2026-12-27T12:55:00+02:00",
+          "event": "Reviewed resubmission PNG via Playwright and drafted feedback (proposed_score: 68/100, previous: 64/100 and 52/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-27T13:03:15+02:00",
+          "event": "Published NEW LMS assessment (68/100, lms_only, assessment_id: 6b30f07370c1f124c0646e0f; prior 52 and 64 preserved); verified live (unread: false)"
+        }
+      ]
+    },
+    "5b9de898de1038dbaafc5c1d": {
+      "student_name": "Наталія Верченко",
+      "assessment_id": "6b2c71f50c99bd748b4b05fa",
+      "previous_answer_id": "6b2c71f50c99bd748b4b05e9",
+      "latest_answer_id": "6b332c3f665822e3b3fc046e",
+      "latest_assessment_id": "6b33820298f6eee3b117b3b6",
+      "answers_count": 2,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-29T03:42:55.312Z",
+      "score": 81,
+      "previous_score": 69,
+      "proposed_score": 81,
+      "draft_path": "drafts/nataliia-verchenko.md",
+      "published_at": "2026-12-29T09:48:50.726Z",
+      "gdrive_actions": [],
+      "lms_action": {
+        "tool": "hillel-lms_lms:lms_grade_homework",
+        "target_answer_id": "6b332c3f665822e3b3fc046e",
+        "returned_assessment_id": "6b33820298f6eee3b117b3b6",
+        "points": 81,
+        "assessment_date": "2026-12-29T09:48:50.726Z",
+        "verified": true
+      },
+      "blocker_reason": null,
+      "extracted_urls": [
+        "https://lms.ithillel.ua/uploads/images/f7f49c51d4386d107d15cd86632b2111.png",
+        "https://drive.google.com/file/d/1evvgdQGr1eXW2U7UJnklxYvafulWgk7v/view?usp=sharing"
+      ],
+      "files": [],
+      "history": [
+        {
+          "at": "2026-12-25T21:41:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, image + Google Drive link, latest_answer_id: 6b2c71f50c99bd748b4b05e9, at: 2026-12-24T01:14:29.749Z)"
+        },
+        {
+          "at": "2026-12-25T21:48:00+02:00",
+          "event": "Reviewed PNG via Playwright and drafted feedback (proposed_score: 69/100, answered 2 embedded questions, lms_only; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-25T21:56:46+02:00",
+          "event": "Published in Hillel LMS (69/100, lms_only, assessment_id: 6b2eca7e1e577524226daa0d); verified live (unread: false)"
+        },
+        {
+          "at": "2026-12-29T10:49:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, answers_count: 2, Drive link 1evvgdQGr1eXW2U7UJnklxYvafulWgk7v, latest_answer_id: 6b332c3f665822e3b3fc046e, at: 2026-12-29T03:42:55.312Z)"
+        },
+        {
+          "at": "2026-12-29T10:55:00+02:00",
+          "event": "Downloaded Drive .drawio v2 and drafted feedback (proposed_score: 81/100, previous: 69/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "timestamp": "2026-12-29T09:48:50.726Z",
+          "event": "published",
+          "submission_type": "resubmission",
+          "score": 81,
+          "previous_score": 69,
+          "assessment_id": "6b33820298f6eee3b117b3b6",
+          "answer_id": "6b332c3f665822e3b3fc046e",
+          "delivery_mode": "lms_only"
+        }
+      ]
+    },
+    "6aef742c89485e0a7c2afe76": {
+      "student_name": "Roman Mylkus",
+      "assessment_id": "6b2d2dcdd9603d24e0108ae6",
+      "previous_answer_id": "6b2d2dcdd9603d24e0108ad5",
+      "latest_answer_id": "6b2ff62da4821824b1a70ed9",
+      "latest_assessment_id": "6b30f071ef6fda248dfa5490",
+      "answers_count": 2,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-26T17:15:25.394Z",
+      "score": 95,
+      "previous_score": 80,
+      "proposed_score": 95,
+      "draft_path": "drafts/roman-mylkus.md",
+      "published_at": "2026-12-27T11:03:13.979Z",
+      "gdrive_actions": [],
+      "lms_action": "lms_grade_homework",
+      "blocker_reason": null,
+      "extracted_urls": [],
+      "files": [
+        {
+          "file_id": 1370998,
+          "mongo_id": "6b2d2dcaa4821824b19d6de6",
+          "originalname": "DZ_6.2_Roman_Mylkus.drawio"
+        },
+        {
+          "file_id": 1371371,
+          "mongo_id": "6b2ff625a4821824b1a70ecb",
+          "originalname": "DZ_6.2_Roman_Mylkus (1).drawio"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-25T21:41:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, file: DZ_6.2_Roman_Mylkus.drawio, latest_answer_id: 6b2d2dcdd9603d24e0108ad5, at: 2026-12-24T14:35:57.787Z)"
+        },
+        {
+          "at": "2026-12-25T21:48:00+02:00",
+          "event": "Parsed .drawio XML and drafted feedback (proposed_score: 80/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-25T21:56:44+02:00",
+          "event": "Published in Hillel LMS (80/100, lms_only, assessment_id: 6b2eca7ca4821824b1a39b0a); verified live (unread: false)"
+        },
+        {
+          "at": "2026-12-27T12:49:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, answers_count: 2, file: DZ_6.2_Roman_Mylkus (1).drawio, text: 'Поправив зауваження', latest_answer_id: 6b2ff62da4821824b1a70ed9, at: 2026-12-26T17:15:25.394Z)"
+        },
+        {
+          "at": "2026-12-27T12:55:00+02:00",
+          "event": "Parsed resubmission .drawio XML and drafted feedback (proposed_score: 95/100, previous: 80/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-27T13:03:13+02:00",
+          "event": "Published NEW LMS assessment (95/100, lms_only, assessment_id: 6b30f071ef6fda248dfa5490; prior 80 preserved); verified live (unread: false)"
+        }
+      ]
+    },
+    "6ae220169c0da704d7886074": {
+      "student_name": "Oleksii Boiko",
+      "assessment_id": "6b2d54b6c1e197242e9b50a6",
+      "previous_answer_id": "6b2d54b5c1e197242e9b5095",
+      "latest_answer_id": "6b314e32cbfe1521e02a2559",
+      "latest_assessment_id": "6b338200ba8236e615c530f0",
+      "answers_count": 2,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-27T17:43:14.747Z",
+      "score": 100,
+      "previous_score": 93,
+      "proposed_score": 100,
+      "draft_path": "drafts/oleksii-boiko.md",
+      "published_at": "2026-12-29T09:48:48.916Z",
+      "gdrive_actions": [],
+      "lms_action": {
+        "tool": "hillel-lms_lms:lms_grade_homework",
+        "target_answer_id": "6b314e32cbfe1521e02a2559",
+        "returned_assessment_id": "6b338200ba8236e615c530f0",
+        "points": 100,
+        "assessment_date": "2026-12-29T09:48:48.916Z",
+        "verified": true
+      },
+      "blocker_reason": null,
+      "extracted_urls": [],
+      "files": [
+        {
+          "file_id": 1371040,
+          "mongo_id": "6b2d54b21e5775242268b3ec",
+          "originalname": "ДЗ_6_2_Бойко_Олексій.drawio"
+        },
+        {
+          "file_id": 1371479,
+          "mongo_id": "6b314e23c1e197242ea87a63",
+          "originalname": "ДЗ_6_2_Бойко_Олексій в2.drawio"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-25T21:41:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, file: ДЗ_6_2_Бойко_Олексій.drawio, latest_answer_id: 6b2d54b5c1e197242e9b5095, at: 2026-12-24T17:21:57.980Z)"
+        },
+        {
+          "at": "2026-12-25T21:48:00+02:00",
+          "event": "Parsed .drawio XML and drafted feedback (proposed_score: 93/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-25T21:56:44+02:00",
+          "event": "Published in Hillel LMS (93/100, lms_only, assessment_id: 6b2eca7c1e577524226da9cc); verified live (unread: false)"
+        },
+        {
+          "at": "2026-12-29T10:49:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, answers_count: 2, file: ДЗ_6_2_Бойко_Олексій в2.drawio, latest_answer_id: 6b314e32cbfe1521e02a2559, at: 2026-12-27T17:43:14.747Z)"
+        },
+        {
+          "at": "2026-12-29T10:55:00+02:00",
+          "event": "Parsed .drawio v2 XML and drafted feedback (proposed_score: 100/100, previous: 93/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "timestamp": "2026-12-29T09:48:48.916Z",
+          "event": "published",
+          "submission_type": "resubmission",
+          "score": 100,
+          "previous_score": 93,
+          "assessment_id": "6b338200ba8236e615c530f0",
+          "answer_id": "6b314e32cbfe1521e02a2559",
+          "delivery_mode": "lms_only"
+        }
+      ]
+    },
+    "6b084c888c5918567384f207": {
+      "student_name": "Даниїл Дудіч",
+      "assessment_id": "6b3017a1cbfe1521e0263833",
+      "latest_answer_id": "6b3017a1cbfe1521e0263822",
+      "latest_assessment_id": "6b30f07239206724cc8ea34f",
+      "answers_count": 1,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "initial",
+      "submitted_at": "2026-12-26T19:38:09.822Z",
+      "score": 90,
+      "previous_score": null,
+      "proposed_score": 90,
+      "draft_path": "drafts/danyil-dudich.md",
+      "published_at": "2026-12-27T11:03:14.524Z",
+      "gdrive_actions": [],
+      "lms_action": "lms_grade_homework",
+      "blocker_reason": null,
+      "extracted_urls": [
+        "https://app.diagrams.net/#G1e4dl2AJU-V0G9bVjVk1tDsMYQSmk7LXg#%7B%22pageId%22%3A%22ePaw0arZdy-DNHczFxhd%22%7D"
+      ],
+      "files": [],
+      "history": [
+        {
+          "at": "2026-12-27T12:49:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, diagrams.net link, latest_answer_id: 6b3017a1cbfe1521e0263822, at: 2026-12-26T19:38:09.822Z)"
+        },
+        {
+          "at": "2026-12-27T12:55:00+02:00",
+          "event": "Downloaded Drive .drawio, parsed 2 pages, drafted feedback (proposed_score: 90/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-27T13:03:14+02:00",
+          "event": "Published in Hillel LMS (90/100, lms_only, assessment_id: 6b30f07239206724cc8ea34f); verified live (unread: false)"
+        }
+      ]
+    },
+    "6b0421d916f3911d3dc9f288": {
+      "student_name": "Андрій Галагуз",
+      "assessment_id": "6b30dcb8cbfe1521e0281332",
+      "previous_answer_id": "6b30dcb7cbfe1521e0281321",
+      "latest_answer_id": "6b3248a9ce3df9e6030e4bed",
+      "latest_assessment_id": "6b338202cef23ee6be77454c",
+      "answers_count": 2,
+      "unread": false,
+      "lms_status": "assessed",
+      "local_status": "published",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-28T11:31:53.215Z",
+      "score": 86,
+      "previous_score": 76,
+      "proposed_score": 86,
+      "draft_path": "drafts/andrii-halahuz.md",
+      "published_at": "2026-12-29T09:48:50.135Z",
+      "gdrive_actions": [],
+      "lms_action": {
+        "tool": "hillel-lms_lms:lms_grade_homework",
+        "target_answer_id": "6b3248a9ce3df9e6030e4bed",
+        "returned_assessment_id": "6b338202cef23ee6be77454c",
+        "points": 86,
+        "assessment_date": "2026-12-29T09:48:50.135Z",
+        "verified": true
+      },
+      "blocker_reason": null,
+      "extracted_urls": [],
+      "files": [
+        {
+          "file_id": 1371409,
+          "mongo_id": "6b30dcabaf6bd024996d1c9e",
+          "originalname": "DZ_6.2_Halahuz_Andrii.drawio"
+        },
+        {
+          "file_id": 1371663,
+          "mongo_id": "6b3248859035f6e5fdf1a829",
+          "originalname": "ДЗ_ 6.2_ выправлення.drawio"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-27T12:49:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, file: DZ_6.2_Halahuz_Andrii.drawio, latest_answer_id: 6b30dcb7cbfe1521e0281321, at: 2026-12-27T09:39:03.992Z)"
+        },
+        {
+          "at": "2026-12-27T12:55:00+02:00",
+          "event": "Parsed .drawio XML and drafted feedback (proposed_score: 76/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "at": "2026-12-27T13:03:15+02:00",
+          "event": "Published in Hillel LMS (76/100, lms_only, assessment_id: 6b30f073c1e197242ea6cc3d); verified live (unread: false)"
+        },
+        {
+          "at": "2026-12-29T10:49:00+02:00",
+          "event": "Resubmission received in LMS (unread: true, answers_count: 2, file: ДЗ_ 6.2_ выправлення.drawio, latest_answer_id: 6b3248a9ce3df9e6030e4bed, at: 2026-12-28T11:31:53.215Z)"
+        },
+        {
+          "at": "2026-12-29T10:55:00+02:00",
+          "event": "Parsed .drawio v2 XML and drafted feedback (proposed_score: 86/100, previous: 76/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "timestamp": "2026-12-29T09:48:50.135Z",
+          "event": "published",
+          "submission_type": "resubmission",
+          "score": 86,
+          "previous_score": 76,
+          "assessment_id": "6b338202cef23ee6be77454c",
+          "answer_id": "6b3248a9ce3df9e6030e4bed",
+          "delivery_mode": "lms_only"
+        }
+      ]
+    },
+    "6b0303f1d892981d31adb5db": {
+      "student_name": "Вадим Бортняк",
+      "assessment_id": "6b318151ef6fda248dfd25fe",
+      "latest_answer_id": "6b318151ef6fda248dfd25ed",
+      "latest_assessment_id": "6b3382011a8c0ae6e8ea5252",
+      "answers_count": 1,
+      "unread": false,
+      "lms_status": "pending",
+      "local_status": "published",
+      "submission_type": "initial",
+      "submitted_at": "2026-12-27T21:21:21.125Z",
+      "score": 98,
+      "previous_score": null,
+      "proposed_score": 98,
+      "draft_path": "drafts/vadym-bortniak.md",
+      "published_at": "2026-12-29T09:48:49.520Z",
+      "gdrive_actions": [],
+      "lms_action": {
+        "tool": "hillel-lms_lms:lms_grade_homework",
+        "target_answer_id": "6b318151ef6fda248dfd25ed",
+        "returned_assessment_id": "6b3382011a8c0ae6e8ea5252",
+        "points": 98,
+        "assessment_date": "2026-12-29T09:48:49.520Z",
+        "verified": true
+      },
+      "blocker_reason": null,
+      "extracted_urls": [
+        "https://docs.google.com/document/d/1-ehZaSPgwb6wzL67ooPN3D8Q0ZnTwPaexSY9DIy74TU/edit?hl=uk&tab=t.0"
+      ],
+      "files": [],
+      "history": [
+        {
+          "at": "2026-12-29T10:49:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, Google Docs, latest_answer_id: 6b318151ef6fda248dfd25ed, at: 2026-12-27T21:21:21.125Z)"
+        },
+        {
+          "at": "2026-12-29T10:55:00+02:00",
+          "event": "Viewed inline image via getGoogleDocImage and drafted feedback (proposed_score: 98/100, lms_only; awaiting Gate #2)"
+        },
+        {
+          "timestamp": "2026-12-29T09:48:49.520Z",
+          "event": "published",
+          "submission_type": "initial",
+          "score": 98,
+          "previous_score": null,
+          "assessment_id": "6b3382011a8c0ae6e8ea5252",
+          "answer_id": "6b318151ef6fda248dfd25ed",
+          "delivery_mode": "lms_only"
+        }
+      ]
+    },
+    "6b05b862fb9a75f1552b9519": {
+      "student_name": "Альона Петушкова",
+      "assessment_id": "6b31819d1e5775242276dede",
+      "latest_answer_id": "6b33b47041f869e6dc3c2d13",
+      "latest_assessment_id": "6b338203cef23ee6be7745d2",
+      "answers_count": 1,
+      "unread": true,
+      "lms_status": "pending",
+      "local_status": "pending",
+      "submission_type": "resubmission",
+      "submitted_at": "2026-12-29T13:24:00.279Z",
+      "score": 72,
+      "previous_score": null,
+      "proposed_score": 72,
+      "draft_path": "drafts/alona-petushkova.md",
+      "published_at": "2026-12-29T09:48:51.992Z",
+      "gdrive_actions": [],
+      "lms_action": {
+        "tool": "hillel-lms_lms:lms_grade_homework",
+        "target_answer_id": "6b31819d1e5775242276decd",
+        "returned_assessment_id": "6b338203cef23ee6be7745d2",
+        "points": 72,
+        "assessment_date": "2026-12-29T09:48:51.992Z",
+        "verified": true
+      },
+      "blocker_reason": null,
+      "extracted_urls": [],
+      "files": [
+        {
+          "file_id": 1371522,
+          "mongo_id": "6b3185cacbfe1521e02b4453",
+          "originalname": "Діаграма без назви.drawio.png"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-29T10:49:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, file: Діаграма без назви.drawio.png, latest_answer_id: 6b31819d1e5775242276decd, at: 2026-12-27T21:22:37.731Z)"
+        },
+        {
+          "at": "2026-12-29T10:55:00+02:00",
+          "event": "Reviewed PNG and drafted feedback (proposed_score: 72/100, provisional, lms_only; awaiting Gate #2)"
+        },
+        {
+          "timestamp": "2026-12-29T09:48:51.992Z",
+          "event": "published",
+          "submission_type": "initial",
+          "score": 72,
+          "previous_score": null,
+          "assessment_id": "6b338203cef23ee6be7745d2",
+          "answer_id": "6b31819d1e5775242276decd",
+          "delivery_mode": "lms_only"
+        },
+        {
+          "timestamp": "2026-12-29T13:24:00.279Z",
+          "event": "resubmission_detected",
+          "answer_id": "6b33b47041f869e6dc3c2d13",
+          "previous_score": 72
+        }
+      ]
+    },
+    "6afdc0c471d43c16fd188880": {
+      "student_name": "Нікіта Лагно",
+      "assessment_id": "6b325abacef23ee6be719fe5",
+      "latest_answer_id": "6b325ab9cef23ee6be719fd4",
+      "latest_assessment_id": "6b338203cef23ee6be774595",
+      "answers_count": 1,
+      "unread": false,
+      "lms_status": "pending",
+      "local_status": "published",
+      "submission_type": "initial",
+      "submitted_at": "2026-12-28T12:48:57.992Z",
+      "score": 73,
+      "previous_score": null,
+      "proposed_score": 73,
+      "draft_path": "drafts/nikita-lahno.md",
+      "published_at": "2026-12-29T09:48:51.362Z",
+      "gdrive_actions": [],
+      "lms_action": {
+        "tool": "hillel-lms_lms:lms_grade_homework",
+        "target_answer_id": "6b325ab9cef23ee6be719fd4",
+        "returned_assessment_id": "6b338203cef23ee6be774595",
+        "points": 73,
+        "assessment_date": "2026-12-29T09:48:51.362Z",
+        "verified": true
+      },
+      "blocker_reason": null,
+      "extracted_urls": [],
+      "files": [
+        {
+          "file_id": 1371682,
+          "mongo_id": "6b325a76feac9be6a65a9e28",
+          "originalname": "DZ_6_2_Nikita_Lahno.png"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-29T10:49:00+02:00",
+          "event": "Initial submission received in LMS (unread: true, file: DZ_6_2_Nikita_Lahno.png, latest_answer_id: 6b325ab9cef23ee6be719fd4, at: 2026-12-28T12:48:57.992Z)"
+        },
+        {
+          "at": "2026-12-29T10:55:00+02:00",
+          "event": "Reviewed PNG and drafted feedback (proposed_score: 73/100, provisional, lms_only; awaiting Gate #2)"
+        },
+        {
+          "timestamp": "2026-12-29T09:48:51.362Z",
+          "event": "published",
+          "submission_type": "initial",
+          "score": 73,
+          "previous_score": null,
+          "assessment_id": "6b338203cef23ee6be774595",
+          "answer_id": "6b325ab9cef23ee6be719fd4",
+          "delivery_mode": "lms_only"
+        }
+      ]
+    }
+  }
 }

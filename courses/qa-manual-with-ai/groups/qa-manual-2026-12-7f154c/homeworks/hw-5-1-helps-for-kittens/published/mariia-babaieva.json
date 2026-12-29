@@ -1,0 +1,51 @@
+{
+  "course_slug": "qa-manual-with-ai",
+  "group_slug": "qa-manual-2026-12-7f154c",
+  "homework_slug": "hw-5-1-helps-for-kittens",
+  "student_name": "Марія Бабаєва",
+  "student_id": "6a469b1b2ed2eb8ebcb5ac49",
+  "lms_homework_id": "6b094cf93468125613096419",
+  "result_id": "6b297a1f6bc0a98358bf2524",
+  "latest_answer_id": "6b297a1f6bc0a98358bf2514",
+  "latest_assessment_id": "6b2eccfdaf6bd02499673cfc",
+  "submission_type": "initial",
+  "type": "graded_provisional",
+  "published_at": "2026-12-25T20:07:25.046Z",
+  "score": 59,
+  "previous_score": 0,
+  "delivery_mode": "hybrid",
+  "gdrive_actions": [
+    {
+      "channel": "gdrive_inline_bold_text",
+      "file_id": "1-dGdRnrBg9RfpAtmqYYq0nNrnpN-Vem3qJxJmgkfbiM",
+      "comments_inserted_inline": 14,
+      "summary_block_inserted": true,
+      "summary_block_range": "7420-9367",
+      "prefix": "Від викладача:",
+      "style": "bold",
+      "prior_unanchored_comments_deleted": 8,
+      "verified": true
+    }
+  ],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "type": "access_request_commenter",
+      "target_answer_id": "6b297a1f6bc0a98358bf2514",
+      "returned_assessment_id": "6b2ac066566ee14f83994eca",
+      "points": 0,
+      "assessment_date": "2026-12-22T18:24:38.101Z",
+      "note": "Попередній запит ролі Commenter на fluffy999@gmail.com збережено без змін.",
+      "verified": true
+    }
+  ],
+  "lms_publishing": {
+    "tool": "hillel-lms_lms:lms_grade_homework",
+    "target_answer_id": "6b297a1f6bc0a98358bf2514",
+    "returned_assessment_id": "6b2eccfdaf6bd02499673cfc",
+    "points": 59,
+    "assessment_date": "2026-12-25T20:07:25.046Z",
+    "note": "Після перепідключення gdrive MCP (main2) підтверджено доступ fluffy999@gmail.com, опубліковано й верифіковано 8 коментарів у Google Doc, після чого додано новий запис оцінки 59/100 у Hillel LMS (попередній запис 6b2ac066566ee14f83994eca збережено).",
+    "verified": true
+  }
+}
