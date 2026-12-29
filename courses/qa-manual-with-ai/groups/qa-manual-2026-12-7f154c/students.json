@@ -10,7 +10,9 @@
     "attendance_pct": 100.0,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Чорногорія",
+    "background": "Шукає роботу; прийшов за порадою друзів"
   },
   {
     "id": "6b0303f1d892981d31adb5db",
@@ -23,7 +25,9 @@
     "attendance_pct": 100.0,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Київ",
+    "background": "Автомобільна галузь; шукає віддалену роботу"
   },
   {
     "id": "6aef742c89485e0a7c2afe76",
@@ -36,12 +40,14 @@
     "attendance_pct": 85.7,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Львів",
+    "background": "Контролер якості; поглиблення знань"
   },
   {
-    "id": "6b0421d916f3911d3dc9f288",
-    "name": "Андрій Галагуз",
-    "points": 284,
+    "id": "6b05b862fb9a75f1552b9519",
+    "name": "Альона Петушкова",
+    "points": 285,
     "position": 4,
     "grade": null,
     "attended": 7,
@@ -49,12 +55,14 @@
     "attendance_pct": 100.0,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Київ — Кропивницький",
+    "background": "Страхування; навчалася на дизайнера"
   },
   {
-    "id": "5b9de898de1038dbaafc5c1d",
-    "name": "Наталія Верченко",
-    "points": 279,
+    "id": "6b0421d916f3911d3dc9f288",
+    "name": "Андрій Галагуз",
+    "points": 284,
     "position": 5,
     "grade": null,
     "attended": 7,
@@ -62,12 +70,14 @@
     "attendance_pct": 100.0,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Київ",
+    "background": "Контроль якості систем автоматики"
   },
   {
-    "id": "6b05b862fb9a75f1552b9519",
-    "name": "Альона Петушкова",
-    "points": 272,
+    "id": "5b9de898de1038dbaafc5c1d",
+    "name": "Наталія Верченко",
+    "points": 279,
     "position": 6,
     "grade": null,
     "attended": 7,
@@ -75,7 +85,9 @@
     "attendance_pct": 100.0,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": null,
+    "background": "Веб-девелопер / фронтенд (з 2015 року)"
   },
   {
     "id": "6afdc0c471d43c16fd188880",
@@ -88,7 +100,9 @@
     "attendance_pct": 85.7,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Дніпро",
+    "background": "3D-графіка, Tech Support"
   },
   {
     "id": "6b05d74491d00c53e6fa41ca",
@@ -101,7 +115,9 @@
     "attendance_pct": 100.0,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Дніпро",
+    "background": "Кухар; прагне віддаленої роботи"
   },
   {
     "id": "6b084c888c5918567384f207",
@@ -114,7 +130,9 @@
     "attendance_pct": 100.0,
     "hw_done": 3,
     "hw_pct": 100.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Харків → Дніпро",
+    "background": "Прийшов за порадою друзів"
   },
   {
     "id": "6a6c5bc6dd3b9580ffe89f82",
@@ -127,7 +145,9 @@
     "attendance_pct": 100.0,
     "hw_done": 2,
     "hw_pct": 66.7,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Дніпро",
+    "background": "Закінчив бізнес-аналіз, дивився EPAM; вивчає QA для BA (активний в обговореннях)"
   },
   {
     "id": "6a469b1b2ed2eb8ebcb5ac49",
@@ -140,7 +160,9 @@
     "attendance_pct": 85.7,
     "hw_done": 2,
     "hw_pct": 66.7,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Харків / Німеччина",
+    "background": "Цікаво спробувати напрям"
   },
   {
     "id": "6ab268c56a01808f025cb3eb",
@@ -153,7 +175,9 @@
     "attendance_pct": 85.7,
     "hw_done": 1,
     "hw_pct": 33.3,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": null,
+    "background": null
   },
   {
     "id": "6a6ee139a5f77c82d4ee54a0",
@@ -166,7 +190,9 @@
     "attendance_pct": 100.0,
     "hw_done": 0,
     "hw_pct": 0.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Одеса",
+    "background": "Сезонна робота"
   },
   {
     "id": "6b0d7cdd155f97048af42203",
@@ -179,7 +205,9 @@
     "attendance_pct": 100.0,
     "hw_done": 0,
     "hw_pct": 0.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": null,
+    "background": "Юрфак; вирішив спробувати QA"
   },
   {
     "id": "6316359dd58c46717f17d0fc",
@@ -192,7 +220,9 @@
     "attendance_pct": 57.1,
     "hw_done": 0,
     "hw_pct": 0.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": "Одеса",
+    "background": "Колорист; пошук роботи"
   },
   {
     "id": "69bdefdee37f71142516fbaa",
@@ -205,7 +235,9 @@
     "attendance_pct": 28.6,
     "hw_done": 0,
     "hw_pct": 0.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": null,
+    "background": null
   },
   {
     "id": "6b0dad17ff632e04b8544af4",
@@ -218,6 +250,8 @@
     "attendance_pct": 0.0,
     "hw_done": 0,
     "hw_pct": 0.0,
-    "hw_retakes": 0
+    "hw_retakes": 0,
+    "city": null,
+    "background": null
   }
 ]

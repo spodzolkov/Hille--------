@@ -6,21 +6,33 @@
   "student_id": "6b05b862fb9a75f1552b9519",
   "lms_homework_id": "6b094cf93468125613096412",
   "result_id": "6b31819d1e5775242276dede",
-  "latest_answer_id": "6b31819d1e5775242276decd",
-  "latest_assessment_id": "6b338203cef23ee6be7745d2",
-  "submission_type": "initial",
-  "published_at": "2026-12-29T09:48:51.992Z",
-  "score": 72,
-  "previous_score": null,
+  "previous_answer_id": "6b31819d1e5775242276decd",
+  "latest_answer_id": "6b33b47041f869e6dc3c2d13",
+  "latest_assessment_id": "6b33c7060c207be61c7a9a36",
+  "submission_type": "resubmission",
+  "published_at": "2026-12-29T14:43:18.797Z",
+  "score": 85,
+  "previous_score": 72,
   "delivery_mode": "lms_only",
   "gdrive_actions": [],
+  "prior_lms_actions": [
+    {
+      "tool": "hillel-lms_lms:lms_grade_homework",
+      "target_answer_id": "6b31819d1e5775242276decd",
+      "returned_assessment_id": "6b338203cef23ee6be7745d2",
+      "points": 72,
+      "assessment_date": "2026-12-29T09:48:51.992Z",
+      "note": "Проміжна оцінка 72/100 (lms_only, Діаграма без назви.drawio.png).",
+      "verified": true
+    }
+  ],
   "lms_publishing": {
     "tool": "hillel-lms_lms:lms_grade_homework",
-    "target_answer_id": "6b31819d1e5775242276decd",
-    "returned_assessment_id": "6b338203cef23ee6be7745d2",
-    "points": 72,
-    "assessment_date": "2026-12-29T09:48:51.992Z",
-    "note": "Проміжна оцінка 72/100 (lms_only, Діаграма без назви.drawio.png).",
+    "target_answer_id": "6b33b47041f869e6dc3c2d13",
+    "returned_assessment_id": "6b33c7060c207be61c7a9a36",
+    "points": 85,
+    "assessment_date": "2026-12-29T14:43:18.797Z",
+    "note": "Новий запис 85/100 (lms_only, Діаграма гри в кості.png) на перездачу; попередній запис 72/100 (6b338203cef23ee6be7745d2) збережено без змін.",
     "verified": true
   }
 }

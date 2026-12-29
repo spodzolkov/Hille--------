@@ -12,7 +12,7 @@
   "review_plan_path": "courses/qa-manual-with-ai/review-plans/hw-6-2-craps-state-diagram.review-plan.md",
   "review_plan_status": "approved",
   "override_plan_path": null,
-  "last_synced_at": "2026-12-29T16:29:00+02:00",
+  "last_synced_at": "2026-12-29T16:44:00+02:00",
   "submissions": {
     "6b05d74491d00c53e6fa41ca": {
       "student_name": "В'ячеслав Катруц",
@@ -454,25 +454,26 @@
       "student_name": "Альона Петушкова",
       "assessment_id": "6b31819d1e5775242276dede",
       "latest_answer_id": "6b33b47041f869e6dc3c2d13",
-      "latest_assessment_id": "6b338203cef23ee6be7745d2",
+      "latest_assessment_id": "6b33c7060c207be61c7a9a36",
       "answers_count": 1,
-      "unread": true,
+      "unread": false,
       "lms_status": "pending",
-      "local_status": "pending",
+      "local_status": "published",
       "submission_type": "resubmission",
       "submitted_at": "2026-12-29T13:24:00.279Z",
-      "score": 72,
+      "score": 85,
       "previous_score": null,
-      "proposed_score": 72,
+      "proposed_score": 85,
       "draft_path": "drafts/alona-petushkova.md",
-      "published_at": "2026-12-29T09:48:51.992Z",
+      "published_at": "2026-12-29T14:43:18.797Z",
       "gdrive_actions": [],
       "lms_action": {
         "tool": "hillel-lms_lms:lms_grade_homework",
-        "target_answer_id": "6b31819d1e5775242276decd",
-        "returned_assessment_id": "6b338203cef23ee6be7745d2",
-        "points": 72,
-        "assessment_date": "2026-12-29T09:48:51.992Z",
+        "target_answer_id": "6b33b47041f869e6dc3c2d13",
+        "returned_assessment_id": "6b33c7060c207be61c7a9a36",
+        "points": 85,
+        "assessment_date": "2026-12-29T14:43:18.797Z",
+        "note": "Новий запис 85/100 (lms_only, Діаграма гри в кості.png) на перездачу; попередній запис 72/100 (6b338203cef23ee6be7745d2) збережено без змін.",
         "verified": true
       },
       "blocker_reason": null,
@@ -508,8 +509,25 @@
           "event": "resubmission_detected",
           "answer_id": "6b33b47041f869e6dc3c2d13",
           "previous_score": 72
+        },
+        {
+          "timestamp": "2026-12-29T16:37:00+02:00",
+          "event": "drafted",
+          "proposed_score": 85,
+          "previous_score": 72,
+          "answer_id": "6b33b47041f869e6dc3c2d13"
+        },
+        {
+          "timestamp": "2026-12-29T14:43:18.797Z",
+          "event": "published",
+          "submission_type": "resubmission",
+          "score": 85,
+          "previous_score": 72,
+          "assessment_id": "6b33c7060c207be61c7a9a36",
+          "answer_id": "6b33b47041f869e6dc3c2d13"
         }
-      ]
+      ],
+      "drafted_at": "2026-12-29T16:37:00+02:00"
     },
     "6afdc0c471d43c16fd188880": {
       "student_name": "Нікіта Лагно",
